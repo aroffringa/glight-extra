@@ -379,7 +379,12 @@
           }
         }
       ],
-      "connections": []
+      "connections": [
+        {
+          "folder": 2,
+          "name": "Kerst sequence"
+        }
+      ]
     },
     {
       "type": "preset-collection",
@@ -478,8 +483,8 @@
     }
   ],
   "gui": {
-    "window-width": 661,
-    "window-height": 383,
+    "window-width": 344,
+    "window-height": 166,
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
