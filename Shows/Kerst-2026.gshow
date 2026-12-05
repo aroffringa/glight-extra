@@ -413,7 +413,7 @@
         {
           "trigger": {
             "type": "delay",
-            "delay-in-ms": 750,
+            "delay-in-ms": 1500,
             "delay-in-beats": 1,
             "delay-in-syncs": 1
           },
@@ -425,7 +425,7 @@
         {
           "trigger": {
             "type": "delay",
-            "delay-in-ms": 750,
+            "delay-in-ms": 1500,
             "delay-in-beats": 1,
             "delay-in-syncs": 1
           },
@@ -437,7 +437,7 @@
         {
           "trigger": {
             "type": "delay",
-            "delay-in-ms": 750,
+            "delay-in-ms": 1500,
             "delay-in-beats": 1,
             "delay-in-syncs": 1
           },
@@ -449,7 +449,7 @@
         {
           "trigger": {
             "type": "delay",
-            "delay-in-ms": 750,
+            "delay-in-ms": 1500,
             "delay-in-beats": 1,
             "delay-in-syncs": 1
           },
@@ -775,8 +775,8 @@
     }
   ],
   "gui": {
-    "window-width": 400,
-    "window-height": 399,
+    "window-width": 1920,
+    "window-height": 1139,
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
