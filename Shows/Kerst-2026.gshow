@@ -201,7 +201,30 @@
     },
     {
       "type": "preset-collection",
+      "name": "Ree Kl",
+      "parent": 2,
+      "values": [
+        {
+          "controllable-ref": "Light B",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
       "name": "A",
+      "parent": 2,
+      "values": [
+        {
+          "controllable-ref": "Ree Kl",
+          "folder": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Ree Gr",
       "parent": 2,
       "values": [
         {
@@ -216,11 +239,24 @@
       "parent": 2,
       "values": [
         {
-          "controllable-ref": "Light A",
+          "controllable-ref": "Ree Gr",
+          "folder": 2,
           "value": 16777215
         },
         {
-          "controllable-ref": "Light B",
+          "controllable-ref": "Ree Kl",
+          "folder": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Poortje",
+      "parent": 2,
+      "values": [
+        {
+          "controllable-ref": "Light C",
           "value": 16777215
         }
       ]
@@ -231,15 +267,29 @@
       "parent": 2,
       "values": [
         {
-          "controllable-ref": "Light A",
+          "controllable-ref": "Ree Gr",
+          "folder": 2,
           "value": 16777215
         },
         {
-          "controllable-ref": "Light B",
+          "controllable-ref": "Ree Kl",
+          "folder": 2,
           "value": 16777215
         },
         {
-          "controllable-ref": "Light C",
+          "controllable-ref": "Poortje",
+          "folder": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Spar",
+      "parent": 2,
+      "values": [
+        {
+          "controllable-ref": "Light D",
           "value": 16777215
         }
       ]
@@ -247,6 +297,45 @@
     {
       "type": "preset-collection",
       "name": "ABCD",
+      "parent": 2,
+      "values": [
+        {
+          "controllable-ref": "Ree Gr",
+          "folder": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Ree Kl",
+          "folder": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Poortje",
+          "folder": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Spar",
+          "folder": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Nothing",
+      "parent": 0,
+      "values": []
+    },
+    {
+      "type": "fixture-control",
+      "name": "Light F",
+      "parent": 0,
+      "fixture-ref": "Light F"
+    },
+    {
+      "type": "preset-collection",
+      "name": "ABCDE",
       "parent": 2,
       "values": [
         {
@@ -264,14 +353,12 @@
         {
           "controllable-ref": "Light D",
           "value": 16777215
+        },
+        {
+          "controllable-ref": "Light F",
+          "value": 16777215
         }
       ]
-    },
-    {
-      "type": "preset-collection",
-      "name": "Nothing",
-      "parent": 0,
-      "values": []
     },
     {
       "type": "time-sequence",
@@ -281,6 +368,22 @@
       "repeat-count": 0,
       "sequence": {
         "inputs": [
+          {
+            "folder": 2,
+            "name": "Ree Kl"
+          },
+          {
+            "folder": 2,
+            "name": "Ree Gr"
+          },
+          {
+            "folder": 2,
+            "name": "Poortje"
+          },
+          {
+            "folder": 2,
+            "name": "Spar"
+          },
           {
             "folder": 2,
             "name": "A"
@@ -298,11 +401,75 @@
             "name": "ABCD"
           },
           {
+            "folder": 2,
+            "name": "ABCDE"
+          },
+          {
             "name": "Nothing"
           }
         ]
       },
       "steps": [
+        {
+          "trigger": {
+            "type": "delay",
+            "delay-in-ms": 750,
+            "delay-in-beats": 1,
+            "delay-in-syncs": 1
+          },
+          "transition": {
+            "length-in-ms": 250,
+            "type": "fade"
+          }
+        },
+        {
+          "trigger": {
+            "type": "delay",
+            "delay-in-ms": 750,
+            "delay-in-beats": 1,
+            "delay-in-syncs": 1
+          },
+          "transition": {
+            "length-in-ms": 250,
+            "type": "fade"
+          }
+        },
+        {
+          "trigger": {
+            "type": "delay",
+            "delay-in-ms": 750,
+            "delay-in-beats": 1,
+            "delay-in-syncs": 1
+          },
+          "transition": {
+            "length-in-ms": 250,
+            "type": "fade"
+          }
+        },
+        {
+          "trigger": {
+            "type": "delay",
+            "delay-in-ms": 750,
+            "delay-in-beats": 1,
+            "delay-in-syncs": 1
+          },
+          "transition": {
+            "length-in-ms": 250,
+            "type": "fade"
+          }
+        },
+        {
+          "trigger": {
+            "type": "delay",
+            "delay-in-ms": 1500,
+            "delay-in-beats": 1,
+            "delay-in-syncs": 1
+          },
+          "transition": {
+            "length-in-ms": 250,
+            "type": "fade"
+          }
+        },
         {
           "trigger": {
             "type": "delay",
@@ -354,7 +521,7 @@
         {
           "trigger": {
             "type": "delay",
-            "delay-in-ms": 5000,
+            "delay-in-ms": 4000,
             "delay-in-beats": 1,
             "delay-in-syncs": 1
           },
@@ -462,15 +629,20 @@
     },
     {
       "type": "fixture-control",
-      "name": "Light F",
-      "parent": 0,
-      "fixture-ref": "Light F"
-    },
-    {
-      "type": "fixture-control",
       "name": "Light G",
       "parent": 0,
       "fixture-ref": "Light G"
+    },
+    {
+      "type": "preset-collection",
+      "name": "Heg",
+      "parent": 2,
+      "values": [
+        {
+          "controllable-ref": "Light F",
+          "value": 16777215
+        }
+      ]
     }
   ],
   "source-values": [
@@ -564,11 +736,47 @@
       "controllable-ref": "Light G",
       "a": {},
       "b": {}
+    },
+    {
+      "controllable-ref": "Ree Gr",
+      "folder": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Ree Kl",
+      "folder": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Poortje",
+      "folder": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Spar",
+      "folder": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Heg",
+      "folder": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "ABCDE",
+      "folder": 2,
+      "a": {},
+      "b": {}
     }
   ],
   "gui": {
-    "window-width": 344,
-    "window-height": 166,
+    "window-width": 400,
+    "window-height": 399,
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
@@ -686,7 +894,12 @@
             "display-flash-button": true,
             "display-check-button": true,
             "overlay-fade-buttons": true,
-            "source-values": []
+            "source-values": [
+              {
+                "folder": 2,
+                "name": "Ree Gr"
+              }
+            ]
           }
         ]
       }
