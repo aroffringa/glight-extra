@@ -755,73 +755,8 @@
             "overlay-fade-buttons": true,
             "source-values": [
               {
-                "name": "Light A"
-              }
-            ]
-          },
-          {
-            "fader-type": "fader",
-            "display-flash-button": true,
-            "display-check-button": true,
-            "overlay-fade-buttons": true,
-            "source-values": [
-              {
-                "name": "Light B"
-              }
-            ]
-          },
-          {
-            "fader-type": "fader",
-            "display-flash-button": true,
-            "display-check-button": true,
-            "overlay-fade-buttons": true,
-            "source-values": [
-              {
-                "name": "Light C"
-              }
-            ]
-          },
-          {
-            "fader-type": "fader",
-            "display-flash-button": true,
-            "display-check-button": true,
-            "overlay-fade-buttons": true,
-            "source-values": [
-              {
-                "name": "Light D"
-              }
-            ]
-          },
-          {
-            "fader-type": "fader",
-            "display-flash-button": true,
-            "display-check-button": true,
-            "overlay-fade-buttons": true,
-            "source-values": [
-              {
-                "name": "Light E"
-              }
-            ]
-          },
-          {
-            "fader-type": "fader",
-            "display-flash-button": true,
-            "display-check-button": true,
-            "overlay-fade-buttons": true,
-            "source-values": [
-              {
-                "name": "Light F"
-              }
-            ]
-          },
-          {
-            "fader-type": "fader",
-            "display-flash-button": true,
-            "display-check-button": true,
-            "overlay-fade-buttons": true,
-            "source-values": [
-              {
-                "name": "Light G"
+                "folder": 2,
+                "name": "Ree Gr"
               }
             ]
           },
@@ -833,9 +768,66 @@
             "source-values": [
               {
                 "folder": 2,
-                "name": "Ree Gr"
+                "name": "Ree Kl"
               }
             ]
+          },
+          {
+            "fader-type": "fader",
+            "display-flash-button": true,
+            "display-check-button": true,
+            "overlay-fade-buttons": true,
+            "source-values": [
+              {
+                "folder": 2,
+                "name": "Poortje"
+              }
+            ]
+          },
+          {
+            "fader-type": "fader",
+            "display-flash-button": true,
+            "display-check-button": true,
+            "overlay-fade-buttons": true,
+            "source-values": [
+              {
+                "folder": 2,
+                "name": "Spar"
+              }
+            ]
+          },
+          {
+            "fader-type": "fader",
+            "display-flash-button": true,
+            "display-check-button": true,
+            "overlay-fade-buttons": true,
+            "source-values": [
+              {
+                "folder": 2,
+                "name": "Heg"
+              }
+            ]
+          },
+          {
+            "fader-type": "fader",
+            "display-flash-button": true,
+            "display-check-button": true,
+            "overlay-fade-buttons": true,
+            "source-values": []
+          },
+          {
+            "fader-type": "fader",
+            "display-flash-button": true,
+            "display-check-button": true,
+            "overlay-fade-buttons": true,
+            "source-values": []
+          },
+          {
+            "fader-type": "fader",
+            "display-flash-button": true,
+            "display-check-button": true,
+            "overlay-fade-buttons": true,
+            "source-values": []
           }
         ]
       }
