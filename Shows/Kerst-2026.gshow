@@ -370,22 +370,6 @@
         "inputs": [
           {
             "folder": 2,
-            "name": "Ree Kl"
-          },
-          {
-            "folder": 2,
-            "name": "Ree Gr"
-          },
-          {
-            "folder": 2,
-            "name": "Poortje"
-          },
-          {
-            "folder": 2,
-            "name": "Spar"
-          },
-          {
-            "folder": 2,
             "name": "A"
           },
           {
@@ -410,54 +394,6 @@
         ]
       },
       "steps": [
-        {
-          "trigger": {
-            "type": "delay",
-            "delay-in-ms": 1500,
-            "delay-in-beats": 1,
-            "delay-in-syncs": 1
-          },
-          "transition": {
-            "length-in-ms": 250,
-            "type": "fade"
-          }
-        },
-        {
-          "trigger": {
-            "type": "delay",
-            "delay-in-ms": 1500,
-            "delay-in-beats": 1,
-            "delay-in-syncs": 1
-          },
-          "transition": {
-            "length-in-ms": 250,
-            "type": "fade"
-          }
-        },
-        {
-          "trigger": {
-            "type": "delay",
-            "delay-in-ms": 1500,
-            "delay-in-beats": 1,
-            "delay-in-syncs": 1
-          },
-          "transition": {
-            "length-in-ms": 250,
-            "type": "fade"
-          }
-        },
-        {
-          "trigger": {
-            "type": "delay",
-            "delay-in-ms": 1500,
-            "delay-in-beats": 1,
-            "delay-in-syncs": 1
-          },
-          "transition": {
-            "length-in-ms": 250,
-            "type": "fade"
-          }
-        },
         {
           "trigger": {
             "type": "delay",
@@ -775,8 +711,8 @@
     }
   ],
   "gui": {
-    "window-width": 1920,
-    "window-height": 1139,
+    "window-width": 344,
+    "window-height": 166,
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
