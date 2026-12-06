@@ -1336,6 +1336,58 @@
           "value": 16777215
         }
       ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Groen-rood",
+      "parent": 3,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
     }
   ],
   "source-values": [
@@ -1653,6 +1705,16 @@
       "folder": 3,
       "a": {},
       "b": {}
+    },
+    {
+      "controllable-ref": "Groen-rood",
+      "folder": 3,
+      "a": {
+        "value": 1677721,
+        "target-value": 1677721,
+        "fade-speed": 0.33
+      },
+      "b": {}
     }
   ],
   "gui": {
@@ -1787,6 +1849,18 @@
               {
                 "folder": 3,
                 "name": "Blauw"
+              }
+            ]
+          },
+          {
+            "fader-type": "fader",
+            "display-flash-button": true,
+            "display-check-button": true,
+            "overlay-fade-buttons": true,
+            "source-values": [
+              {
+                "folder": 3,
+                "name": "Groen-rood"
               }
             ]
           }
