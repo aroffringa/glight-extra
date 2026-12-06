@@ -13,6 +13,11 @@
       "id": 2,
       "name": "Kerstverlichting",
       "parent": 0
+    },
+    {
+      "id": 3,
+      "name": "Kleuren",
+      "parent": 0
     }
   ],
   "theatre": {
@@ -33,7 +38,7 @@
         "max-pan": 0,
         "min-tilt": 0,
         "max-tilt": 0,
-        "brightness": 10,
+        "brightness": 3,
         "max-power": 5,
         "idle-power": 3,
         "modes": [
@@ -139,6 +144,53 @@
                 "dmx-offset": 3,
                 "shape": 0,
                 "power": 35
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Eurolite LED IP TL-3 QCL",
+        "parent": 0,
+        "short-name": "TL-3",
+        "fixture-class": "Par \/ spot",
+        "shape-count": 1,
+        "min-beam-angle": 0.174533,
+        "max-beam-angle": 0.174533,
+        "min-pan": 0,
+        "max-pan": 0,
+        "min-tilt": 0,
+        "max-tilt": 0,
+        "brightness": 10,
+        "max-power": 30,
+        "idle-power": 3,
+        "modes": [
+          {
+            "name": "4CH",
+            "functions": [
+              {
+                "type": "Red",
+                "dmx-offset": 0,
+                "shape": 0,
+                "power": 7
+              },
+              {
+                "type": "Green",
+                "dmx-offset": 1,
+                "shape": 0,
+                "power": 7
+              },
+              {
+                "type": "Blue",
+                "dmx-offset": 2,
+                "shape": 0,
+                "power": 7
+              },
+              {
+                "type": "White",
+                "dmx-offset": 3,
+                "shape": 0,
+                "power": 9
               }
             ]
           }
@@ -269,8 +321,8 @@
         "name": "LP5IP A",
         "type": "ADJ LP5 IP",
         "mode-index": 0,
-        "position-x": 8.23949,
-        "position-y": 7.36497,
+        "position-x": 8.12612,
+        "position-y": 7.44466,
         "direction": 4.71239,
         "symbol": "normal",
         "functions": [
@@ -304,8 +356,8 @@
         "name": "LP5IP B",
         "type": "ADJ LP5 IP",
         "mode-index": 0,
-        "position-x": 3.05769,
-        "position-y": 7.36497,
+        "position-x": 2.60798,
+        "position-y": 7.44466,
         "direction": 4.71239,
         "symbol": "normal",
         "functions": [
@@ -339,8 +391,8 @@
         "name": "LP5IP C",
         "type": "ADJ LP5 IP",
         "mode-index": 0,
-        "position-x": 1.02371,
-        "position-y": 7.36497,
+        "position-x": 0.802991,
+        "position-y": 7.44466,
         "direction": 4.71239,
         "symbol": "normal",
         "functions": [
@@ -366,6 +418,251 @@
             "name": "L",
             "dmx-channel": {
               "channel": 11
+            }
+          }
+        ]
+      },
+      {
+        "name": "TL-3 A",
+        "type": "Eurolite LED IP TL-3 QCL",
+        "mode-index": 0,
+        "position-x": 8.92304,
+        "position-y": 8.69549,
+        "direction": 4.71239,
+        "symbol": "normal",
+        "functions": [
+          {
+            "name": "R",
+            "dmx-channel": {
+              "channel": 79
+            }
+          },
+          {
+            "name": "G",
+            "dmx-channel": {
+              "channel": 80
+            }
+          },
+          {
+            "name": "B",
+            "dmx-channel": {
+              "channel": 81
+            }
+          },
+          {
+            "name": "W",
+            "dmx-channel": {
+              "channel": 82
+            }
+          }
+        ]
+      },
+      {
+        "name": "TL-3 B",
+        "type": "Eurolite LED IP TL-3 QCL",
+        "mode-index": 0,
+        "position-x": 7.30552,
+        "position-y": 8.69549,
+        "direction": 4.71239,
+        "symbol": "normal",
+        "functions": [
+          {
+            "name": "R",
+            "dmx-channel": {
+              "channel": 83
+            }
+          },
+          {
+            "name": "G",
+            "dmx-channel": {
+              "channel": 84
+            }
+          },
+          {
+            "name": "B",
+            "dmx-channel": {
+              "channel": 85
+            }
+          },
+          {
+            "name": "W",
+            "dmx-channel": {
+              "channel": 86
+            }
+          }
+        ]
+      },
+      {
+        "name": "TL-3 C",
+        "type": "Eurolite LED IP TL-3 QCL",
+        "mode-index": 0,
+        "position-x": 6.0625,
+        "position-y": 8.69549,
+        "direction": 4.71239,
+        "symbol": "normal",
+        "functions": [
+          {
+            "name": "R",
+            "dmx-channel": {
+              "channel": 87
+            }
+          },
+          {
+            "name": "G",
+            "dmx-channel": {
+              "channel": 88
+            }
+          },
+          {
+            "name": "B",
+            "dmx-channel": {
+              "channel": 89
+            }
+          },
+          {
+            "name": "W",
+            "dmx-channel": {
+              "channel": 90
+            }
+          }
+        ]
+      },
+      {
+        "name": "TL-3 D",
+        "type": "Eurolite LED IP TL-3 QCL",
+        "mode-index": 0,
+        "position-x": 4.81949,
+        "position-y": 8.69549,
+        "direction": 4.71239,
+        "symbol": "normal",
+        "functions": [
+          {
+            "name": "R",
+            "dmx-channel": {
+              "channel": 91
+            }
+          },
+          {
+            "name": "G",
+            "dmx-channel": {
+              "channel": 92
+            }
+          },
+          {
+            "name": "B",
+            "dmx-channel": {
+              "channel": 93
+            }
+          },
+          {
+            "name": "W",
+            "dmx-channel": {
+              "channel": 94
+            }
+          }
+        ]
+      },
+      {
+        "name": "TL-3 E",
+        "type": "Eurolite LED IP TL-3 QCL",
+        "mode-index": 0,
+        "position-x": 3.57647,
+        "position-y": 8.69549,
+        "direction": 4.71239,
+        "symbol": "normal",
+        "functions": [
+          {
+            "name": "R",
+            "dmx-channel": {
+              "channel": 95
+            }
+          },
+          {
+            "name": "G",
+            "dmx-channel": {
+              "channel": 96
+            }
+          },
+          {
+            "name": "B",
+            "dmx-channel": {
+              "channel": 97
+            }
+          },
+          {
+            "name": "W",
+            "dmx-channel": {
+              "channel": 98
+            }
+          }
+        ]
+      },
+      {
+        "name": "TL-3 F",
+        "type": "Eurolite LED IP TL-3 QCL",
+        "mode-index": 0,
+        "position-x": 1.61914,
+        "position-y": 8.69549,
+        "direction": 4.71239,
+        "symbol": "normal",
+        "functions": [
+          {
+            "name": "R",
+            "dmx-channel": {
+              "channel": 99
+            }
+          },
+          {
+            "name": "G",
+            "dmx-channel": {
+              "channel": 100
+            }
+          },
+          {
+            "name": "B",
+            "dmx-channel": {
+              "channel": 101
+            }
+          },
+          {
+            "name": "W",
+            "dmx-channel": {
+              "channel": 102
+            }
+          }
+        ]
+      },
+      {
+        "name": "TL-3 G",
+        "type": "Eurolite LED IP TL-3 QCL",
+        "mode-index": 0,
+        "position-x": 0.06626,
+        "position-y": 8.69549,
+        "direction": 4.71239,
+        "symbol": "normal",
+        "functions": [
+          {
+            "name": "R",
+            "dmx-channel": {
+              "channel": 103
+            }
+          },
+          {
+            "name": "G",
+            "dmx-channel": {
+              "channel": 104
+            }
+          },
+          {
+            "name": "B",
+            "dmx-channel": {
+              "channel": 105
+            }
+          },
+          {
+            "name": "W",
+            "dmx-channel": {
+              "channel": 106
             }
           }
         ]
@@ -858,6 +1155,130 @@
           "type": "rgb-colorspace"
         }
       ]
+    },
+    {
+      "type": "fixture-control",
+      "name": "TL-3 A",
+      "parent": 0,
+      "fixture-ref": "TL-3 A",
+      "filters": [
+        {
+          "type": "rgb-colorspace"
+        }
+      ]
+    },
+    {
+      "type": "fixture-control",
+      "name": "TL-3 B",
+      "parent": 0,
+      "fixture-ref": "TL-3 B",
+      "filters": [
+        {
+          "type": "rgb-colorspace"
+        }
+      ]
+    },
+    {
+      "type": "fixture-control",
+      "name": "TL-3 C",
+      "parent": 0,
+      "fixture-ref": "TL-3 C",
+      "filters": [
+        {
+          "type": "rgb-colorspace"
+        }
+      ]
+    },
+    {
+      "type": "fixture-control",
+      "name": "TL-3 D",
+      "parent": 0,
+      "fixture-ref": "TL-3 D",
+      "filters": [
+        {
+          "type": "rgb-colorspace"
+        }
+      ]
+    },
+    {
+      "type": "fixture-control",
+      "name": "TL-3 E",
+      "parent": 0,
+      "fixture-ref": "TL-3 E",
+      "filters": [
+        {
+          "type": "rgb-colorspace"
+        }
+      ]
+    },
+    {
+      "type": "fixture-control",
+      "name": "TL-3 F",
+      "parent": 0,
+      "fixture-ref": "TL-3 F",
+      "filters": [
+        {
+          "type": "rgb-colorspace"
+        }
+      ]
+    },
+    {
+      "type": "fixture-control",
+      "name": "TL-3 G",
+      "parent": 0,
+      "fixture-ref": "TL-3 G",
+      "filters": [
+        {
+          "type": "rgb-colorspace"
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Rood",
+      "parent": 3,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        }
+      ]
     }
   ],
   "source-values": [
@@ -1044,9 +1465,135 @@
       "input-index": 2,
       "a": {},
       "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 A",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 A",
+      "input-index": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 A",
+      "input-index": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 B",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 B",
+      "input-index": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 B",
+      "input-index": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 C",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 C",
+      "input-index": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 C",
+      "input-index": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 D",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 D",
+      "input-index": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 D",
+      "input-index": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 E",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 E",
+      "input-index": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 E",
+      "input-index": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 F",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 F",
+      "input-index": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 F",
+      "input-index": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 G",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 G",
+      "input-index": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "TL-3 G",
+      "input-index": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Rood",
+      "folder": 3,
+      "a": {},
+      "b": {}
     }
   ],
   "gui": {
+    "show-projections": false,
     "window-width": 344,
     "window-height": 166,
     "states": [
@@ -1161,7 +1708,12 @@
             "display-flash-button": true,
             "display-check-button": true,
             "overlay-fade-buttons": true,
-            "source-values": []
+            "source-values": [
+              {
+                "folder": 3,
+                "name": "Rood"
+              }
+            ]
           },
           {
             "fader-type": "fader",
