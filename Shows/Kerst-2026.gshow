@@ -1018,112 +1018,6 @@
       ]
     },
     {
-      "type": "effect",
-      "name": "Avondtimer",
-      "parent": 1,
-      "effect_type": "Timer",
-      "properties": [
-        {
-          "name": "start_pattern",
-          "value": "XXXX-XX-XX 15:00:00"
-        },
-        {
-          "name": "end_pattern",
-          "value": "XXXX-XX-XX 22:15:00"
-        },
-        {
-          "name": "transition_in",
-          "value": {
-            "length-in-ms": 10000,
-            "type": "fade"
-          }
-        },
-        {
-          "name": "transition_out",
-          "value": {
-            "length-in-ms": 10000,
-            "type": "fade"
-          }
-        }
-      ],
-      "connections": [
-        {
-          "folder": 2,
-          "name": "Kerst sequence"
-        }
-      ]
-    },
-    {
-      "type": "effect",
-      "name": "Ochtendtimer",
-      "parent": 1,
-      "effect_type": "Timer",
-      "properties": [
-        {
-          "name": "start_pattern",
-          "value": "XXXX-XX-XX 07:15:00"
-        },
-        {
-          "name": "end_pattern",
-          "value": "XXXX-XX-XX 11:00:00"
-        },
-        {
-          "name": "transition_in",
-          "value": {
-            "length-in-ms": 10000,
-            "type": "fade"
-          }
-        },
-        {
-          "name": "transition_out",
-          "value": {
-            "length-in-ms": 10000,
-            "type": "fade"
-          }
-        }
-      ],
-      "connections": [
-        {
-          "folder": 2,
-          "name": "Kerst sequence"
-        }
-      ]
-    },
-    {
-      "type": "preset-collection",
-      "name": "Timers",
-      "parent": 1,
-      "values": [
-        {
-          "controllable-ref": "Avondtimer",
-          "folder": 1,
-          "value": 16777215
-        },
-        {
-          "controllable-ref": "Ochtendtimer",
-          "folder": 1,
-          "value": 16777215
-        }
-      ]
-    },
-    {
-      "type": "fixture-control",
-      "name": "Light E",
-      "parent": 0,
-      "fixture-ref": "Light E"
-    },
-    {
-      "type": "preset-collection",
-      "name": "Heg",
-      "parent": 2,
-      "values": [
-        {
-          "controllable-ref": "Light F",
-          "value": 16777215
-        }
-      ]
-    },
-    {
       "type": "fixture-control",
       "name": "LP5IP A",
       "parent": 0,
@@ -1235,6 +1129,181 @@
     },
     {
       "type": "preset-collection",
+      "name": "Groen-rood",
+      "parent": 3,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Programma",
+      "parent": 1,
+      "values": [
+        {
+          "controllable-ref": "Kerst sequence",
+          "folder": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Groen-rood",
+          "folder": 3,
+          "value": 1677721
+        }
+      ]
+    },
+    {
+      "type": "effect",
+      "name": "Avondtimer",
+      "parent": 1,
+      "effect_type": "Timer",
+      "properties": [
+        {
+          "name": "start_pattern",
+          "value": "XXXX-XX-XX 15:00:00"
+        },
+        {
+          "name": "end_pattern",
+          "value": "XXXX-XX-XX 22:15:00"
+        },
+        {
+          "name": "transition_in",
+          "value": {
+            "length-in-ms": 10000,
+            "type": "fade"
+          }
+        },
+        {
+          "name": "transition_out",
+          "value": {
+            "length-in-ms": 10000,
+            "type": "fade"
+          }
+        }
+      ],
+      "connections": [
+        {
+          "folder": 1,
+          "name": "Programma"
+        }
+      ]
+    },
+    {
+      "type": "effect",
+      "name": "Ochtendtimer",
+      "parent": 1,
+      "effect_type": "Timer",
+      "properties": [
+        {
+          "name": "start_pattern",
+          "value": "XXXX-XX-XX 07:15:00"
+        },
+        {
+          "name": "end_pattern",
+          "value": "XXXX-XX-XX 11:00:00"
+        },
+        {
+          "name": "transition_in",
+          "value": {
+            "length-in-ms": 10000,
+            "type": "fade"
+          }
+        },
+        {
+          "name": "transition_out",
+          "value": {
+            "length-in-ms": 10000,
+            "type": "fade"
+          }
+        }
+      ],
+      "connections": [
+        {
+          "folder": 1,
+          "name": "Programma"
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Timers",
+      "parent": 1,
+      "values": [
+        {
+          "controllable-ref": "Avondtimer",
+          "folder": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Ochtendtimer",
+          "folder": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "fixture-control",
+      "name": "Light E",
+      "parent": 0,
+      "fixture-ref": "Light E"
+    },
+    {
+      "type": "preset-collection",
+      "name": "Heg",
+      "parent": 2,
+      "values": [
+        {
+          "controllable-ref": "Light F",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
       "name": "Rood",
       "parent": 3,
       "values": [
@@ -1333,58 +1402,6 @@
         {
           "controllable-ref": "TL-3 G",
           "input-index": 2,
-          "value": 16777215
-        }
-      ]
-    },
-    {
-      "type": "preset-collection",
-      "name": "Groen-rood",
-      "parent": 3,
-      "values": [
-        {
-          "controllable-ref": "LP5IP A",
-          "input-index": 1,
-          "value": 16777215
-        },
-        {
-          "controllable-ref": "LP5IP B",
-          "value": 16777215
-        },
-        {
-          "controllable-ref": "LP5IP C",
-          "value": 16777215
-        },
-        {
-          "controllable-ref": "TL-3 A",
-          "value": 16777215
-        },
-        {
-          "controllable-ref": "TL-3 B",
-          "value": 16777215
-        },
-        {
-          "controllable-ref": "TL-3 C",
-          "input-index": 1,
-          "value": 16777215
-        },
-        {
-          "controllable-ref": "TL-3 D",
-          "value": 16777215
-        },
-        {
-          "controllable-ref": "TL-3 E",
-          "input-index": 1,
-          "value": 16777215
-        },
-        {
-          "controllable-ref": "TL-3 F",
-          "input-index": 1,
-          "value": 16777215
-        },
-        {
-          "controllable-ref": "TL-3 G",
-          "input-index": 1,
           "value": 16777215
         }
       ]
@@ -1709,18 +1726,20 @@
     {
       "controllable-ref": "Groen-rood",
       "folder": 3,
-      "a": {
-        "value": 1677721,
-        "target-value": 1677721,
-        "fade-speed": 0.33
-      },
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Programma",
+      "folder": 1,
+      "a": {},
       "b": {}
     }
   ],
   "gui": {
     "show-projections": false,
-    "window-width": 1920,
-    "window-height": 1139,
+    "window-width": 692,
+    "window-height": 298,
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
@@ -1751,8 +1770,8 @@
             "overlay-fade-buttons": true,
             "source-values": [
               {
-                "folder": 2,
-                "name": "Kerst sequence"
+                "folder": 1,
+                "name": "Programma"
               }
             ]
           },
