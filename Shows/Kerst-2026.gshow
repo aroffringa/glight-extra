@@ -1279,6 +1279,63 @@
           "value": 16777215
         }
       ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Blauw",
+      "parent": 3,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 2,
+          "value": 16777215
+        }
+      ]
     }
   ],
   "source-values": [
@@ -1590,12 +1647,18 @@
       "folder": 3,
       "a": {},
       "b": {}
+    },
+    {
+      "controllable-ref": "Blauw",
+      "folder": 3,
+      "a": {},
+      "b": {}
     }
   ],
   "gui": {
     "show-projections": false,
-    "window-width": 344,
-    "window-height": 166,
+    "window-width": 1920,
+    "window-height": 1139,
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
@@ -1720,7 +1783,12 @@
             "display-flash-button": true,
             "display-check-button": true,
             "overlay-fade-buttons": true,
-            "source-values": []
+            "source-values": [
+              {
+                "folder": 3,
+                "name": "Blauw"
+              }
+            ]
           }
         ]
       }
