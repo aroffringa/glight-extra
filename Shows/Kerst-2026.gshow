@@ -262,7 +262,7 @@
           {
             "name": "W",
             "dmx-channel": {
-              "channel": 39
+              "channel": 48
             }
           }
         ]
@@ -279,7 +279,7 @@
           {
             "name": "W",
             "dmx-channel": {
-              "channel": 40
+              "channel": 47
             }
           }
         ]
@@ -1289,24 +1289,24 @@
         {
           "trigger": {
             "type": "delay",
-            "delay-in-ms": 1500,
-            "delay-in-beats": 1,
+            "delay-in-ms": 1000,
+            "delay-in-beats": 0.994863,
             "delay-in-syncs": 1
           },
           "transition": {
-            "length-in-ms": 250,
+            "length-in-ms": 1000,
             "type": "fade"
           }
         },
         {
           "trigger": {
             "type": "delay",
-            "delay-in-ms": 1500,
+            "delay-in-ms": 1000,
             "delay-in-beats": 1,
             "delay-in-syncs": 1
           },
           "transition": {
-            "length-in-ms": 250,
+            "length-in-ms": 1000,
             "type": "fade"
           }
         },
