@@ -26,7 +26,7 @@
     }
   ],
   "theatre": {
-    "width": 10,
+    "width": 14,
     "depth": 10,
     "height": 10,
     "fixture-symbol-size": 0.5,
@@ -200,6 +200,53 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Eurolite LED IP PAR 3x8W QCL Spot",
+        "parent": 0,
+        "short-name": "PAR3",
+        "fixture-class": "Par \/ spot",
+        "shape-count": 1,
+        "min-beam-angle": 0.261799,
+        "max-beam-angle": 0.261799,
+        "min-pan": 0,
+        "max-pan": 0,
+        "min-tilt": 0,
+        "max-tilt": 0,
+        "brightness": 10,
+        "max-power": 30,
+        "idle-power": 6,
+        "modes": [
+          {
+            "name": "4CH",
+            "functions": [
+              {
+                "type": "Red",
+                "dmx-offset": 0,
+                "shape": 0,
+                "power": 6
+              },
+              {
+                "type": "Green",
+                "dmx-offset": 1,
+                "shape": 0,
+                "power": 6
+              },
+              {
+                "type": "Blue",
+                "dmx-offset": 2,
+                "shape": 0,
+                "power": 6
+              },
+              {
+                "type": "White",
+                "dmx-offset": 3,
+                "shape": 0,
+                "power": 6
+              }
+            ]
+          }
+        ]
       }
     ],
     "fixtures": [
@@ -207,8 +254,8 @@
         "name": "Light A",
         "type": "Xmas light",
         "mode-index": 0,
-        "position-x": 1.3021,
-        "position-y": 0.446506,
+        "position-x": 7.06179,
+        "position-y": 2.85822,
         "direction": 1.5708,
         "symbol": "normal",
         "functions": [
@@ -224,10 +271,10 @@
         "name": "Light B",
         "type": "Xmas light",
         "mode-index": 0,
-        "position-x": 2.3021,
-        "position-y": 0.446506,
+        "position-x": 6.27281,
+        "position-y": 2.63023,
         "direction": 1.5708,
-        "symbol": "normal",
+        "symbol": "small",
         "functions": [
           {
             "name": "W",
@@ -241,10 +288,10 @@
         "name": "Light C",
         "type": "Xmas light",
         "mode-index": 0,
-        "position-x": 3.3021,
-        "position-y": 0.446506,
+        "position-x": 0.287817,
+        "position-y": 3.64607,
         "direction": 1.5708,
-        "symbol": "normal",
+        "symbol": "small",
         "functions": [
           {
             "name": "W",
@@ -258,8 +305,8 @@
         "name": "Light D",
         "type": "Xmas light",
         "mode-index": 0,
-        "position-x": 4.3021,
-        "position-y": 0.446506,
+        "position-x": 12.6859,
+        "position-y": 1.48315,
         "direction": 1.5708,
         "symbol": "normal",
         "functions": [
@@ -275,8 +322,8 @@
         "name": "Light E",
         "type": "Xmas light",
         "mode-index": 0,
-        "position-x": 5.3021,
-        "position-y": 0.446506,
+        "position-x": 13.0365,
+        "position-y": 2.39595,
         "direction": 1.5708,
         "symbol": "normal",
         "functions": [
@@ -292,8 +339,8 @@
         "name": "Light F",
         "type": "Xmas light",
         "mode-index": 0,
-        "position-x": 6.3021,
-        "position-y": 0.446506,
+        "position-x": 4.48951,
+        "position-y": 0.0376831,
         "direction": 1.5708,
         "symbol": "normal",
         "functions": [
@@ -309,8 +356,8 @@
         "name": "Light G",
         "type": "Xmas light",
         "mode-index": 0,
-        "position-x": 7.3021,
-        "position-y": 0.446506,
+        "position-x": 0.712999,
+        "position-y": 2.96109,
         "direction": 1.5708,
         "symbol": "normal",
         "functions": [
@@ -326,8 +373,8 @@
         "name": "LP5IP A",
         "type": "ADJ LP5 IP",
         "mode-index": 0,
-        "position-x": 8.12612,
-        "position-y": 7.44466,
+        "position-x": 11.898,
+        "position-y": 7.81665,
         "direction": 4.71239,
         "symbol": "normal",
         "functions": [
@@ -361,8 +408,8 @@
         "name": "LP5IP B",
         "type": "ADJ LP5 IP",
         "mode-index": 0,
-        "position-x": 2.60798,
-        "position-y": 7.44466,
+        "position-x": 6.37991,
+        "position-y": 7.81665,
         "direction": 4.71239,
         "symbol": "normal",
         "functions": [
@@ -396,8 +443,8 @@
         "name": "LP5IP C",
         "type": "ADJ LP5 IP",
         "mode-index": 0,
-        "position-x": 0.802991,
-        "position-y": 7.44466,
+        "position-x": 4.57492,
+        "position-y": 7.81665,
         "direction": 4.71239,
         "symbol": "normal",
         "functions": [
@@ -431,8 +478,8 @@
         "name": "TL-3 A",
         "type": "Eurolite LED IP TL-3 QCL",
         "mode-index": 0,
-        "position-x": 8.92304,
-        "position-y": 8.69549,
+        "position-x": 12.7011,
+        "position-y": 8.61603,
         "direction": 4.71239,
         "symbol": "normal",
         "functions": [
@@ -466,8 +513,8 @@
         "name": "TL-3 B",
         "type": "Eurolite LED IP TL-3 QCL",
         "mode-index": 0,
-        "position-x": 7.30552,
-        "position-y": 8.69549,
+        "position-x": 11.0836,
+        "position-y": 8.61603,
         "direction": 4.71239,
         "symbol": "normal",
         "functions": [
@@ -501,8 +548,8 @@
         "name": "TL-3 C",
         "type": "Eurolite LED IP TL-3 QCL",
         "mode-index": 0,
-        "position-x": 6.0625,
-        "position-y": 8.69549,
+        "position-x": 9.84058,
+        "position-y": 8.61603,
         "direction": 4.71239,
         "symbol": "normal",
         "functions": [
@@ -536,8 +583,8 @@
         "name": "TL-3 D",
         "type": "Eurolite LED IP TL-3 QCL",
         "mode-index": 0,
-        "position-x": 4.81949,
-        "position-y": 8.69549,
+        "position-x": 8.59757,
+        "position-y": 8.61603,
         "direction": 4.71239,
         "symbol": "normal",
         "functions": [
@@ -571,8 +618,8 @@
         "name": "TL-3 E",
         "type": "Eurolite LED IP TL-3 QCL",
         "mode-index": 0,
-        "position-x": 3.57647,
-        "position-y": 8.69549,
+        "position-x": 7.35455,
+        "position-y": 8.61603,
         "direction": 4.71239,
         "symbol": "normal",
         "functions": [
@@ -606,8 +653,8 @@
         "name": "TL-3 F",
         "type": "Eurolite LED IP TL-3 QCL",
         "mode-index": 0,
-        "position-x": 1.61914,
-        "position-y": 8.69549,
+        "position-x": 5.39722,
+        "position-y": 8.61603,
         "direction": 4.71239,
         "symbol": "normal",
         "functions": [
@@ -641,8 +688,8 @@
         "name": "TL-3 G",
         "type": "Eurolite LED IP TL-3 QCL",
         "mode-index": 0,
-        "position-x": 0.06626,
-        "position-y": 8.69549,
+        "position-x": 3.84434,
+        "position-y": 8.61603,
         "direction": 4.71239,
         "symbol": "normal",
         "functions": [
@@ -668,6 +715,181 @@
             "name": "W",
             "dmx-channel": {
               "channel": 106
+            }
+          }
+        ]
+      },
+      {
+        "name": "LP7IP A",
+        "type": "ADJ LP7 IP",
+        "mode-index": 0,
+        "position-x": 10.7778,
+        "position-y": 6.22112,
+        "direction": 4.71239,
+        "symbol": "normal",
+        "functions": [
+          {
+            "name": "R",
+            "dmx-channel": {
+              "channel": 19
+            }
+          },
+          {
+            "name": "G",
+            "dmx-channel": {
+              "channel": 20
+            }
+          },
+          {
+            "name": "B",
+            "dmx-channel": {
+              "channel": 21
+            }
+          },
+          {
+            "name": "L",
+            "dmx-channel": {
+              "channel": 22
+            }
+          }
+        ]
+      },
+      {
+        "name": "LP7IP B",
+        "type": "ADJ LP7 IP",
+        "mode-index": 0,
+        "position-x": 9.81524,
+        "position-y": 6.22112,
+        "direction": 4.71239,
+        "symbol": "normal",
+        "functions": [
+          {
+            "name": "R",
+            "dmx-channel": {
+              "channel": 23
+            }
+          },
+          {
+            "name": "G",
+            "dmx-channel": {
+              "channel": 24
+            }
+          },
+          {
+            "name": "B",
+            "dmx-channel": {
+              "channel": 25
+            }
+          },
+          {
+            "name": "L",
+            "dmx-channel": {
+              "channel": 26
+            }
+          }
+        ]
+      },
+      {
+        "name": "LP7IP C",
+        "type": "ADJ LP7 IP",
+        "mode-index": 0,
+        "position-x": 8.85264,
+        "position-y": 6.22112,
+        "direction": 4.71239,
+        "symbol": "normal",
+        "functions": [
+          {
+            "name": "R",
+            "dmx-channel": {
+              "channel": 27
+            }
+          },
+          {
+            "name": "G",
+            "dmx-channel": {
+              "channel": 28
+            }
+          },
+          {
+            "name": "B",
+            "dmx-channel": {
+              "channel": 29
+            }
+          },
+          {
+            "name": "L",
+            "dmx-channel": {
+              "channel": 30
+            }
+          }
+        ]
+      },
+      {
+        "name": "LP7IP D",
+        "type": "ADJ LP7 IP",
+        "mode-index": 0,
+        "position-x": 7.89003,
+        "position-y": 6.22112,
+        "direction": 4.71239,
+        "symbol": "normal",
+        "functions": [
+          {
+            "name": "R",
+            "dmx-channel": {
+              "channel": 31
+            }
+          },
+          {
+            "name": "G",
+            "dmx-channel": {
+              "channel": 32
+            }
+          },
+          {
+            "name": "B",
+            "dmx-channel": {
+              "channel": 33
+            }
+          },
+          {
+            "name": "L",
+            "dmx-channel": {
+              "channel": 34
+            }
+          }
+        ]
+      },
+      {
+        "name": "PAR3 A",
+        "type": "Eurolite LED IP PAR 3x8W QCL Spot",
+        "mode-index": 0,
+        "position-x": 4.67839,
+        "position-y": 4.95174,
+        "direction": 1.5708,
+        "symbol": "normal",
+        "functions": [
+          {
+            "name": "R",
+            "dmx-channel": {
+              "channel": 35
+            }
+          },
+          {
+            "name": "G",
+            "dmx-channel": {
+              "channel": 36
+            }
+          },
+          {
+            "name": "B",
+            "dmx-channel": {
+              "channel": 37
+            }
+          },
+          {
+            "name": "W",
+            "dmx-channel": {
+              "channel": 38
             }
           }
         ]
@@ -1133,6 +1355,61 @@
       ]
     },
     {
+      "type": "fixture-control",
+      "name": "LP7IP A",
+      "parent": 0,
+      "fixture-ref": "LP7IP A",
+      "filters": [
+        {
+          "type": "rgb-colorspace"
+        }
+      ]
+    },
+    {
+      "type": "fixture-control",
+      "name": "LP7IP B",
+      "parent": 0,
+      "fixture-ref": "LP7IP B",
+      "filters": [
+        {
+          "type": "rgb-colorspace"
+        }
+      ]
+    },
+    {
+      "type": "fixture-control",
+      "name": "LP7IP C",
+      "parent": 0,
+      "fixture-ref": "LP7IP C",
+      "filters": [
+        {
+          "type": "rgb-colorspace"
+        }
+      ]
+    },
+    {
+      "type": "fixture-control",
+      "name": "PAR3 A",
+      "parent": 0,
+      "fixture-ref": "PAR3 A",
+      "filters": [
+        {
+          "type": "rgb-colorspace"
+        }
+      ]
+    },
+    {
+      "type": "fixture-control",
+      "name": "LP7IP D",
+      "parent": 0,
+      "fixture-ref": "LP7IP D",
+      "filters": [
+        {
+          "type": "rgb-colorspace"
+        }
+      ]
+    },
+    {
       "type": "preset-collection",
       "name": "Groen-rood",
       "parent": 3,
@@ -1181,6 +1458,29 @@
           "controllable-ref": "TL-3 G",
           "input-index": 1,
           "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 10066329
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 10066329
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 10066329
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 10066329
         }
       ]
     },
@@ -2883,6 +3183,91 @@
     {
       "controllable-ref": "Hoofdsequence",
       "folder": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "LP7IP A",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "LP7IP A",
+      "input-index": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "LP7IP A",
+      "input-index": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "LP7IP B",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "LP7IP B",
+      "input-index": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "LP7IP B",
+      "input-index": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "LP7IP C",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "LP7IP C",
+      "input-index": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "LP7IP C",
+      "input-index": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "LP7IP D",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "LP7IP D",
+      "input-index": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "LP7IP D",
+      "input-index": 2,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "PAR3 A",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "PAR3 A",
+      "input-index": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "PAR3 A",
+      "input-index": 2,
       "a": {},
       "b": {}
     }
