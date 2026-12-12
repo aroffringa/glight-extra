@@ -2725,6 +2725,26 @@
         {
           "controllable-ref": "TL-3 G",
           "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
         }
       ]
     },
@@ -2780,6 +2800,31 @@
         },
         {
           "controllable-ref": "TL-3 G",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
           "input-index": 2,
           "value": 16777215
         }
