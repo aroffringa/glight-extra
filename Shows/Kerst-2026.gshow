@@ -1294,19 +1294,19 @@
             "delay-in-syncs": 1
           },
           "transition": {
-            "length-in-ms": 1000,
+            "length-in-ms": 4000,
             "type": "fade"
           }
         },
         {
           "trigger": {
             "type": "delay",
-            "delay-in-ms": 1000,
+            "delay-in-ms": 1500,
             "delay-in-beats": 1,
             "delay-in-syncs": 1
           },
           "transition": {
-            "length-in-ms": 1000,
+            "length-in-ms": 250,
             "type": "fade"
           }
         },
@@ -1366,7 +1366,7 @@
             "delay-in-syncs": 1
           },
           "transition": {
-            "length-in-ms": 250,
+            "length-in-ms": 4000,
             "type": "fade"
           }
         }
@@ -3029,6 +3029,103 @@
           "value": 16777215
         }
       ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Groen",
+      "parent": 3,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
     }
   ],
   "source-values": [
@@ -3338,13 +3435,17 @@
     {
       "controllable-ref": "Rood",
       "folder": 3,
-      "a": {},
+      "a": {
+        "fade-speed": 0.33
+      },
       "b": {}
     },
     {
       "controllable-ref": "Blauw",
       "folder": 3,
-      "a": {},
+      "a": {
+        "fade-speed": 0.33
+      },
       "b": {}
     },
     {
@@ -3566,6 +3667,14 @@
       "input-index": 2,
       "a": {},
       "b": {}
+    },
+    {
+      "controllable-ref": "Groen",
+      "folder": 3,
+      "a": {
+        "fade-speed": 0.33
+      },
+      "b": {}
     }
   ],
   "gui": {
@@ -3674,8 +3783,8 @@
             "overlay-fade-buttons": true,
             "source-values": [
               {
-                "folder": 2,
-                "name": "ABCDEF"
+                "folder": 3,
+                "name": "Rood"
               }
             ]
           },
@@ -3687,7 +3796,7 @@
             "source-values": [
               {
                 "folder": 3,
-                "name": "Rood"
+                "name": "Groen"
               }
             ]
           },
