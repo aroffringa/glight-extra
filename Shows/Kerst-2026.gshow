@@ -3954,7 +3954,7 @@
         "delay-in-syncs": 1
       },
       "transition": {
-        "length-in-ms": 3000,
+        "length-in-ms": 5000,
         "type": "fade"
       },
       "sequence": {
