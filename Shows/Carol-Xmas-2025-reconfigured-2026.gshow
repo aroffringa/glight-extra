@@ -714,25 +714,25 @@
           {
             "name": "R",
             "dmx-channel": {
-              "channel": 127
+              "channel": 12
             }
           },
           {
             "name": "G",
             "dmx-channel": {
-              "channel": 128
+              "channel": 13
             }
           },
           {
             "name": "B",
             "dmx-channel": {
-              "channel": 129
+              "channel": 14
             }
           },
           {
             "name": "W",
             "dmx-channel": {
-              "channel": 130
+              "channel": 15
             }
           }
         ]
@@ -17170,8 +17170,8 @@
   "gui": {
     "show-beams": false,
     "show-projections": false,
-    "window-width": 1016,
-    "window-height": 579,
+    "window-width": 1920,
+    "window-height": 1139,
     "states": [
       {
         "name": "Unnamed fader setup",
