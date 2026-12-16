@@ -43,6 +43,26 @@
       "id": 8,
       "name": "Muurspots",
       "parent": 0
+    },
+    {
+      "id": 9,
+      "name": "Kleurlampen",
+      "parent": 0
+    },
+    {
+      "id": 10,
+      "name": "Geel chase snel",
+      "parent": 9
+    },
+    {
+      "id": 11,
+      "name": "Fire",
+      "parent": 9
+    },
+    {
+      "id": 12,
+      "name": "Pink chase",
+      "parent": 9
     }
   ],
   "theatre": {
@@ -800,7 +820,7 @@
         "mode-index": 0,
         "position-x": 8.9563,
         "position-y": 6.14207,
-        "direction": 4.71239,
+        "direction": 4.62512,
         "symbol": "normal",
         "functions": [
           {
@@ -835,7 +855,8 @@
         "mode-index": 0,
         "position-x": 8.16768,
         "position-y": 6.14207,
-        "direction": 4.71239,
+        "direction": 4.79966,
+        "tilt": 0.959931,
         "symbol": "normal",
         "functions": [
           {
@@ -5420,6 +5441,5093 @@
       ]
     },
     {
+      "type": "preset-collection",
+      "name": "Muur paars",
+      "parent": 8,
+      "values": [
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 12632256
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 12632256
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 12632256
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 12632256
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "R2-Lblauw",
+      "parent": 6,
+      "values": [
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Poort Gr",
+          "folder": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "R2-rood",
+      "parent": 6,
+      "values": [
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "R3-geel",
+      "parent": 6,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Ree Gr",
+          "folder": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_1",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_2",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_3",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_4",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_5",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_6",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_7",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_8",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_9",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_10",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_11",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_12",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_13",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_14",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_15",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_16",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_17",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Geel chase snel_18",
+      "parent": 10,
+      "values": [
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Geel chase snel",
+      "parent": 10,
+      "trigger": {
+        "type": "sync",
+        "delay-in-ms": 500,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 250,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 10,
+            "name": "Geel chase snel_1"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_2"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_3"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_4"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_5"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_6"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_7"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_8"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_9"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_10"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_11"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_12"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_13"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_14"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_15"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_16"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_17"
+          },
+          {
+            "folder": 10,
+            "name": "Geel chase snel_18"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Ro-gr-ge-bl",
+      "parent": 8,
+      "values": [
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "R1-rood",
+      "parent": 6,
+      "values": [
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Ree Kl",
+          "folder": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "R1-groen",
+      "parent": 6,
+      "values": [
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift1_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift1_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift1_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift1_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift1_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift1_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift1_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift1_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift1_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift1_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift1",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1080,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift1_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift1_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift1_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift1_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift1_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift1_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift1_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift1_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift1_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift1_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift2_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift2_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift2_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift2_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift2_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift2_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift2_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift2_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift2_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift2_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift2",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1011,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift2_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift2_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift2_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift2_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift2_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift2_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift2_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift2_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift2_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift2_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift3_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift3_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift3_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift3_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift3_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift3_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift3_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift3_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift3_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift3_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift3",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1092,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift3_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift3_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift3_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift3_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift3_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift3_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift3_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift3_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift3_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift3_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift4_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift4_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift4_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift4_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift4_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift4_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift4_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift4_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift4_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift4_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift4",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1093,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift4_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift4_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift4_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift4_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift4_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift4_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift4_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift4_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift4_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift4_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift5_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift5_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift5_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift5_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift5_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift5_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift5_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift5_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift5_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift5_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift5",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1014,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift5_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift5_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift5_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift5_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift5_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift5_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift5_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift5_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift5_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift5_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift6_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift6_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift6_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift6_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift6_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift6_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift6_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift6_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift6_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift6_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift6",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1105,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift6_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift6_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift6_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift6_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift6_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift6_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift6_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift6_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift6_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift6_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift7_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift7_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift7_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift7_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift7_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift7_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift7_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift7_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift7_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift7_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift7",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1106,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift7_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift7_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift7_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift7_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift7_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift7_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift7_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift7_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift7_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift7_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift8_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift8_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift8_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift8_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift8_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift8_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift8_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift8_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift8_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift8_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift8",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1027,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift8_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift8_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift8_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift8_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift8_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift8_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift8_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift8_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift8_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift8_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift9_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift9_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift9_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift9_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift9_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift9_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift9_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift9_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift9_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift9_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift9",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1068,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift9_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift9_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift9_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift9_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift9_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift9_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift9_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift9_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift9_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift9_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift10_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift10_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift10_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift10_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift10_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift10_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift10_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift10_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift10_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift10_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift10",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1039,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift10_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift10_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift10_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift10_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift10_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift10_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift10_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift10_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift10_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift10_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift11_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift11_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift11_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift11_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift11_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift11_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift11_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift11_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift11_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift11_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift11",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1020,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift11_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift11_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift11_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift11_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift11_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift11_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift11_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift11_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift11_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift11_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift12_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift12_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift12_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift12_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift12_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift12_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift12_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift12_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift12_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift12_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift12",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1071,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift12_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift12_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift12_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift12_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift12_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift12_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift12_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift12_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift12_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift12_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift13_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift13_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift13_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift13_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift13_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift13_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift13_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift13_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift13_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift13_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift13",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1042,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift13_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift13_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift13_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift13_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift13_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift13_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift13_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift13_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift13_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift13_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift14_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift14_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift14_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift14_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift14_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift14_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift14_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift14_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift14_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift14_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift14",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1033,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift14_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift14_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift14_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift14_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift14_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift14_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift14_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift14_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift14_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift14_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift15_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift15_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift15_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift15_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift15_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift15_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift15_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift15_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift15_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift15_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift15",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1074,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift15_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift15_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift15_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift15_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift15_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift15_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift15_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift15_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift15_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift15_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift16_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift16_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift16_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift16_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift16_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift16_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift16_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift16_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift16_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift16_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift16",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1115,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift16_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift16_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift16_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift16_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift16_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift16_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift16_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift16_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift16_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift16_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift17_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift17_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift17_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift17_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift17_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift17_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift17_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift17_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift17_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift17_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift17",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1116,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift17_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift17_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift17_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift17_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift17_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift17_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift17_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift17_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift17_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift17_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift18_1",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift18_2",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift18_3",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift18_4",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift18_5",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 1,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift18_6",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 1,
+          "value": 8421504
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift18_7",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 2,
+          "value": 2105376
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift18_8",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 1,
+          "value": 6316128
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift18_9",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Colourshift18_10",
+      "parent": 11,
+      "values": [
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 1,
+          "value": 12632256
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Colourshift18",
+      "parent": 11,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 1117,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 11,
+            "name": "Colourshift18_1"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift18_2"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift18_3"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift18_4"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift18_5"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift18_6"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift18_7"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift18_8"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift18_9"
+          },
+          {
+            "folder": 11,
+            "name": "Colourshift18_10"
+          }
+        ]
+      }
+    },
+    {
+      "type": "effect",
+      "name": "Fire",
+      "parent": 11,
+      "effect_type": "Flicker",
+      "properties": [
+        {
+          "name": "speed",
+          "value": 50382
+        }
+      ],
+      "connections": [
+        {
+          "folder": 11,
+          "name": "Colourshift1"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift2"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift3"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift4"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift5"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift6"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift7"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift8"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift9"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift10"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift11"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift12"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift13"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift14"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift15"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift16"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift17"
+        },
+        {
+          "folder": 11,
+          "name": "Colourshift18"
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Regenboog",
+      "parent": 6,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 5460819
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 10855845
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 13816530
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 8421504
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 4868682
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 9737364
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 12895428
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 1,
+          "value": 4605510
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 1,
+          "value": 9145227
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Pink chase_1",
+      "parent": 12,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Pink chase_2",
+      "parent": 12,
+      "values": [
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Alles",
+      "parent": 0,
+      "values": [
+        {
+          "controllable-ref": "Light A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Light B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Light C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Light D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Light E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Light F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Light G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
       "type": "scene",
       "name": "Zoosters Breakout",
       "parent": 0,
@@ -5931,12 +11039,1152 @@
         },
         {
           "offset": 12299.3,
-          "duration": 1000,
+          "duration": 185.961,
           "type": "control",
           "start-value": 16777215,
           "end-value": 0,
           "controllable-ref": "Random wit chase_14",
           "folder": 7
+        },
+        {
+          "offset": 12485.3,
+          "duration": 208.62,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_1",
+          "folder": 7
+        },
+        {
+          "offset": 12693.9,
+          "duration": 195.011,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_2",
+          "folder": 7
+        },
+        {
+          "offset": 12888.9,
+          "duration": 213.152,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_3",
+          "folder": 7
+        },
+        {
+          "offset": 13102,
+          "duration": 195.011,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_4",
+          "folder": 7
+        },
+        {
+          "offset": 13297.1,
+          "duration": 195.011,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_5",
+          "folder": 7
+        },
+        {
+          "offset": 13492.1,
+          "duration": 181.406,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_6",
+          "folder": 7
+        },
+        {
+          "offset": 13492.1,
+          "duration": 399.1,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "B-Rood",
+          "folder": 8
+        },
+        {
+          "offset": 13673.5,
+          "duration": 217.687,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_7",
+          "folder": 7
+        },
+        {
+          "offset": 13891.2,
+          "duration": 204.082,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_8",
+          "folder": 7
+        },
+        {
+          "offset": 13891.2,
+          "duration": 553.284,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "C-Geel",
+          "folder": 8
+        },
+        {
+          "offset": 14095.2,
+          "duration": 176.871,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_9",
+          "folder": 7
+        },
+        {
+          "offset": 14272.1,
+          "duration": 167.8,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_10",
+          "folder": 7
+        },
+        {
+          "offset": 14439.9,
+          "duration": 217.687,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_11",
+          "folder": 7
+        },
+        {
+          "offset": 14657.6,
+          "duration": 204.082,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_12",
+          "folder": 7
+        },
+        {
+          "offset": 14861.7,
+          "duration": 199.546,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_13",
+          "folder": 7
+        },
+        {
+          "offset": 15061.2,
+          "duration": 176.871,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_14",
+          "folder": 7
+        },
+        {
+          "offset": 15274.4,
+          "duration": 208.617,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_1",
+          "folder": 7
+        },
+        {
+          "offset": 15483,
+          "duration": 195.011,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_2",
+          "folder": 7
+        },
+        {
+          "offset": 15678,
+          "duration": 213.152,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_3",
+          "folder": 7
+        },
+        {
+          "offset": 15891.2,
+          "duration": 190.476,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "A-Groen",
+          "folder": 8
+        },
+        {
+          "offset": 16081.6,
+          "duration": 185.941,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "B-Rood",
+          "folder": 8
+        },
+        {
+          "offset": 16267.6,
+          "duration": 222.222,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "C-Geel",
+          "folder": 8
+        },
+        {
+          "offset": 16489.8,
+          "duration": 185.941,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "B-Rood",
+          "folder": 8
+        },
+        {
+          "offset": 16489.8,
+          "duration": 566.893,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Gradient geel-groen-paars",
+          "folder": 6
+        },
+        {
+          "offset": 16997.7,
+          "duration": 204.082,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_1",
+          "folder": 7
+        },
+        {
+          "offset": 17201.8,
+          "duration": 385.488,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_2",
+          "folder": 7
+        },
+        {
+          "offset": 17587.3,
+          "duration": 399.093,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_3",
+          "folder": 7
+        },
+        {
+          "offset": 17986.4,
+          "duration": 399.093,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_5",
+          "folder": 7
+        },
+        {
+          "offset": 18385.5,
+          "duration": 380.952,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_7",
+          "folder": 7
+        },
+        {
+          "offset": 18766.4,
+          "duration": 390.023,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_9",
+          "folder": 7
+        },
+        {
+          "offset": 19156.5,
+          "duration": 226.757,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_10",
+          "folder": 7
+        },
+        {
+          "offset": 19383.2,
+          "duration": 163.265,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_11",
+          "folder": 7
+        },
+        {
+          "offset": 19546.5,
+          "duration": 181.406,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_12",
+          "folder": 7
+        },
+        {
+          "offset": 19727.9,
+          "duration": 412.698,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_13",
+          "folder": 7
+        },
+        {
+          "offset": 19727.9,
+          "duration": 412.698,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Muur paars",
+          "folder": 8
+        },
+        {
+          "offset": 20140.6,
+          "duration": 1000,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Muur paars",
+          "folder": 8
+        },
+        {
+          "offset": 20140.6,
+          "duration": 575.964,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_14",
+          "folder": 7
+        },
+        {
+          "offset": 20716.6,
+          "duration": 426.304,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_1",
+          "folder": 7
+        },
+        {
+          "offset": 21142.9,
+          "duration": 403.628,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_2",
+          "folder": 7
+        },
+        {
+          "offset": 21546.5,
+          "duration": 380.952,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_3",
+          "folder": 7
+        },
+        {
+          "offset": 21927.4,
+          "duration": 1000,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_4",
+          "folder": 7
+        },
+        {
+          "offset": 22136.1,
+          "duration": 190.476,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "A-Groen",
+          "folder": 8
+        },
+        {
+          "offset": 22326.5,
+          "duration": 185.941,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "B-Rood",
+          "folder": 8
+        },
+        {
+          "offset": 22512.5,
+          "duration": 222.222,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "C-Geel",
+          "folder": 8
+        },
+        {
+          "offset": 22734.7,
+          "duration": 185.941,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "B-Rood",
+          "folder": 8
+        },
+        {
+          "offset": 22734.7,
+          "duration": 566.893,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Gradient geel-groen-paars",
+          "folder": 6
+        },
+        {
+          "offset": 23242.6,
+          "duration": 204.082,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_1",
+          "folder": 7
+        },
+        {
+          "offset": 23446.7,
+          "duration": 385.488,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_2",
+          "folder": 7
+        },
+        {
+          "offset": 23832.2,
+          "duration": 399.093,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_3",
+          "folder": 7
+        },
+        {
+          "offset": 24231.3,
+          "duration": 399.093,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_5",
+          "folder": 7
+        },
+        {
+          "offset": 24630.4,
+          "duration": 380.952,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_7",
+          "folder": 7
+        },
+        {
+          "offset": 25011.3,
+          "duration": 390.023,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_9",
+          "folder": 7
+        },
+        {
+          "offset": 25401.4,
+          "duration": 226.757,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_10",
+          "folder": 7
+        },
+        {
+          "offset": 25628.1,
+          "duration": 163.265,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_11",
+          "folder": 7
+        },
+        {
+          "offset": 25791.4,
+          "duration": 181.406,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_12",
+          "folder": 7
+        },
+        {
+          "offset": 25972.8,
+          "duration": 412.698,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_13",
+          "folder": 7
+        },
+        {
+          "offset": 25972.8,
+          "duration": 412.698,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Muur paars",
+          "folder": 8
+        },
+        {
+          "offset": 26385.5,
+          "duration": 1000,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Muur paars",
+          "folder": 8
+        },
+        {
+          "offset": 26385.5,
+          "duration": 575.964,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_14",
+          "folder": 7
+        },
+        {
+          "offset": 26961.5,
+          "duration": 426.304,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_1",
+          "folder": 7
+        },
+        {
+          "offset": 27387.8,
+          "duration": 403.628,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_2",
+          "folder": 7
+        },
+        {
+          "offset": 27791.4,
+          "duration": 380.952,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_3",
+          "folder": 7
+        },
+        {
+          "offset": 28172.3,
+          "duration": 444.444,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_4",
+          "folder": 7
+        },
+        {
+          "offset": 28616.8,
+          "duration": 204.082,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Random wit chase_5",
+          "folder": 7
+        },
+        {
+          "offset": 28820.9,
+          "duration": 195.011,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R1-rood",
+          "folder": 6
+        },
+        {
+          "offset": 29015.9,
+          "duration": 199.546,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R2-Lblauw",
+          "folder": 6
+        },
+        {
+          "offset": 29215.4,
+          "duration": 430.839,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "R3-geel",
+          "folder": 6
+        },
+        {
+          "offset": 29854.9,
+          "duration": 539.683,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "R3-geel",
+          "folder": 6
+        },
+        {
+          "offset": 30394.6,
+          "duration": 430.839,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R3-geel",
+          "folder": 6
+        },
+        {
+          "offset": 30825.4,
+          "duration": 544.218,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R2-rood",
+          "folder": 6
+        },
+        {
+          "offset": 31369.6,
+          "duration": 471.655,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R1-groen",
+          "folder": 6
+        },
+        {
+          "offset": 31841.3,
+          "duration": 195.011,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R1-groen",
+          "folder": 6
+        },
+        {
+          "offset": 32036.3,
+          "duration": 199.546,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R2-rood",
+          "folder": 6
+        },
+        {
+          "offset": 32235.8,
+          "duration": 176.871,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R3-geel",
+          "folder": 6
+        },
+        {
+          "offset": 32412.7,
+          "duration": 181.406,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R2-Lblauw",
+          "folder": 6
+        },
+        {
+          "offset": 32594.1,
+          "duration": 163.265,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R1-rood",
+          "folder": 6
+        },
+        {
+          "offset": 32757.4,
+          "duration": 176.871,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R2-Lblauw",
+          "folder": 6
+        },
+        {
+          "offset": 32934.2,
+          "duration": 185.941,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R3-geel",
+          "folder": 6
+        },
+        {
+          "offset": 33120.2,
+          "duration": 167.8,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R2-rood",
+          "folder": 6
+        },
+        {
+          "offset": 33288,
+          "duration": 176.871,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R1-groen",
+          "folder": 6
+        },
+        {
+          "offset": 33464.9,
+          "duration": 176.871,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R2-Lblauw",
+          "folder": 6
+        },
+        {
+          "offset": 33641.7,
+          "duration": 176.871,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R3-geel",
+          "folder": 6
+        },
+        {
+          "offset": 33805,
+          "duration": 185.941,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "R1-rood",
+          "folder": 6
+        },
+        {
+          "offset": 33959.2,
+          "duration": 1043.08,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Regenboog",
+          "folder": 6
+        },
+        {
+          "offset": 33959.2,
+          "duration": 530.612,
+          "type": "control",
+          "start-value": 0,
+          "end-value": 16777215,
+          "controllable-ref": "Geel chase snel",
+          "folder": 10
+        },
+        {
+          "offset": 34489.8,
+          "duration": 5800.45,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Geel chase snel",
+          "folder": 10
+        },
+        {
+          "offset": 35342.4,
+          "duration": 244.898,
+          "type": "control",
+          "start-value": 0,
+          "end-value": 16777215,
+          "controllable-ref": "Regenboog",
+          "folder": 6
+        },
+        {
+          "offset": 35587.3,
+          "duration": 1000,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Regenboog",
+          "folder": 6
+        },
+        {
+          "offset": 36848.1,
+          "duration": 244.898,
+          "type": "control",
+          "start-value": 0,
+          "end-value": 16777215,
+          "controllable-ref": "Regenboog",
+          "folder": 6
+        },
+        {
+          "offset": 37093,
+          "duration": 1000,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Regenboog",
+          "folder": 6
+        },
+        {
+          "offset": 38485.3,
+          "duration": 244.898,
+          "type": "control",
+          "start-value": 0,
+          "end-value": 16777215,
+          "controllable-ref": "Regenboog",
+          "folder": 6
+        },
+        {
+          "offset": 38730.2,
+          "duration": 1000,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Regenboog",
+          "folder": 6
+        },
+        {
+          "offset": 40045.4,
+          "duration": 244.898,
+          "type": "control",
+          "start-value": 0,
+          "end-value": 16777215,
+          "controllable-ref": "Regenboog",
+          "folder": 6
+        },
+        {
+          "offset": 40045.4,
+          "duration": 244.898,
+          "type": "control",
+          "start-value": 0,
+          "end-value": 16777215,
+          "controllable-ref": "Ro-gr-ge-bl",
+          "folder": 8
+        },
+        {
+          "offset": 40290.2,
+          "duration": 1000,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Regenboog",
+          "folder": 6
+        },
+        {
+          "offset": 40290.2,
+          "duration": 1000,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Ro-gr-ge-bl",
+          "folder": 8
+        },
+        {
+          "offset": 40290.2,
+          "duration": 4072.56,
+          "type": "control",
+          "start-value": 0,
+          "end-value": 16777215,
+          "controllable-ref": "Fire",
+          "folder": 11
+        },
+        {
+          "offset": 44362.8,
+          "duration": 8507.94,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Fire",
+          "folder": 11
+        },
+        {
+          "offset": 46562.4,
+          "duration": 625.85,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_1",
+          "folder": 7
+        },
+        {
+          "offset": 47188.2,
+          "duration": 952.381,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_2",
+          "folder": 7
+        },
+        {
+          "offset": 48140.6,
+          "duration": 580.499,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_3",
+          "folder": 7
+        },
+        {
+          "offset": 48721.1,
+          "duration": 965.986,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_4",
+          "folder": 7
+        },
+        {
+          "offset": 49687.1,
+          "duration": 657.596,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_5",
+          "folder": 7
+        },
+        {
+          "offset": 50344.7,
+          "duration": 893.424,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_6",
+          "folder": 7
+        },
+        {
+          "offset": 51238.1,
+          "duration": 426.304,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_7",
+          "folder": 7
+        },
+        {
+          "offset": 51664.4,
+          "duration": 426.304,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_8",
+          "folder": 7
+        },
+        {
+          "offset": 52090.7,
+          "duration": 408.163,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_9",
+          "folder": 7
+        },
+        {
+          "offset": 52498.9,
+          "duration": 371.882,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_11",
+          "folder": 7
+        },
+        {
+          "offset": 52870.7,
+          "duration": 1573.7,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Random wit chase_13",
+          "folder": 7
+        },
+        {
+          "offset": 52870.7,
+          "duration": 1573.7,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Pink chase_1",
+          "folder": 12
+        },
+        {
+          "offset": 54444.4,
+          "duration": 1596.37,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Pink chase_2",
+          "folder": 12
+        },
+        {
+          "offset": 56040.8,
+          "duration": 1569.16,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Pink chase_1",
+          "folder": 12
+        },
+        {
+          "offset": 57610,
+          "duration": 1600.91,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Pink chase_2",
+          "folder": 12
+        },
+        {
+          "offset": 59210.9,
+          "duration": 1551.02,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Pink chase_1",
+          "folder": 12
+        },
+        {
+          "offset": 60761.9,
+          "duration": 1569.16,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Pink chase_2",
+          "folder": 12
+        },
+        {
+          "offset": 62331.1,
+          "duration": 1600.91,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Pink chase_1",
+          "folder": 12
+        },
+        {
+          "offset": 63932,
+          "duration": 1000,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Pink chase_2",
+          "folder": 12
+        },
+        {
+          "offset": 65142.9,
+          "duration": 1024.94,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Pink chase_1",
+          "folder": 12
+        },
+        {
+          "offset": 65977.3,
+          "duration": 1000,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Pink chase_2",
+          "folder": 12
+        },
+        {
+          "offset": 66693.9,
+          "duration": 716.553,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Pink chase_1",
+          "folder": 12
+        },
+        {
+          "offset": 66888.9,
+          "duration": 1000,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Alles"
+        },
+        {
+          "offset": 68689.3,
+          "duration": 1532.88,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Groen",
+          "folder": 3
+        },
+        {
+          "offset": 70222.2,
+          "duration": 1614.51,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Blauw",
+          "folder": 3
+        },
+        {
+          "offset": 71836.7,
+          "duration": 1541.97,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Rood",
+          "folder": 3
+        },
+        {
+          "offset": 73378.7,
+          "duration": 1000,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 0,
+          "controllable-ref": "Alles"
+        },
+        {
+          "offset": 74616.8,
+          "duration": 217.687,
+          "type": "control",
+          "start-value": 16777215,
+          "end-value": 16777215,
+          "controllable-ref": "Alles"
+        },
+        {
+          "offset": 74616.8,
+          "duration": 1000,
+          "type": "control",
+          "start-value": 0,
+          "end-value": 16777215,
+          "controllable-ref": "Blauw",
+          "folder": 3
         }
       ]
     },
@@ -6011,6 +12259,33 @@
           {
             "folder": 7,
             "name": "Random wit chase_14"
+          }
+        ]
+      }
+    },
+    {
+      "type": "chase",
+      "name": "Pink chase",
+      "parent": 12,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 500,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 250,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 12,
+            "name": "Pink chase_1"
+          },
+          {
+            "folder": 12,
+            "name": "Pink chase_2"
           }
         ]
       }
@@ -6733,6 +13008,1385 @@
       "folder": 8,
       "a": {},
       "b": {}
+    },
+    {
+      "controllable-ref": "Muur paars",
+      "folder": 8,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "R1-rood",
+      "folder": 6,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "R2-Lblauw",
+      "folder": 6,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "R3-geel",
+      "folder": 6,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "R2-rood",
+      "folder": 6,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "R1-groen",
+      "folder": 6,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Regenboog",
+      "folder": 6,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_1",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_2",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_3",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_4",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_5",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_6",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_7",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_8",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_9",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_10",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_11",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_12",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_13",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_14",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_15",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_16",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_17",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Geel chase snel_18",
+      "folder": 10,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Ro-gr-ge-bl",
+      "folder": 8,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Fire",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift1_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift1_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift1_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift1_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift1_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift1_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift1_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift1_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift1_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift1_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift2_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift2_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift2_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift2_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift2_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift2_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift2_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift2_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift2_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift2_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift3_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift3_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift3_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift3_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift3_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift3_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift3_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift3_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift3_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift3_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift4_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift4_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift4_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift4_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift4_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift4_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift4_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift4_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift4_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift4_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift5_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift5_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift5_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift5_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift5_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift5_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift5_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift5_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift5_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift5_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift6_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift6_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift6_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift6_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift6_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift6_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift6_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift6_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift6_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift6_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift7_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift7_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift7_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift7_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift7_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift7_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift7_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift7_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift7_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift7_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift8_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift8_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift8_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift8_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift8_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift8_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift8_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift8_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift8_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift8_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift9_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift9_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift9_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift9_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift9_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift9_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift9_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift9_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift9_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift9_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift10_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift10_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift10_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift10_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift10_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift10_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift10_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift10_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift10_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift10_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift11",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift11_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift11_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift11_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift11_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift11_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift11_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift11_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift11_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift11_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift11_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift12",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift12_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift12_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift12_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift12_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift12_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift12_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift12_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift12_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift12_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift12_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift13",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift13_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift13_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift13_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift13_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift13_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift13_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift13_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift13_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift13_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift13_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift14",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift14_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift14_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift14_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift14_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift14_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift14_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift14_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift14_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift14_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift14_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift15",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift15_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift15_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift15_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift15_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift15_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift15_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift15_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift15_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift15_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift15_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift16",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift16_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift16_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift16_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift16_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift16_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift16_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift16_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift16_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift16_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift16_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift17",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift17_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift17_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift17_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift17_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift17_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift17_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift17_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift17_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift17_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift17_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift18",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift18_1",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift18_2",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift18_3",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift18_4",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift18_5",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift18_6",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift18_7",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift18_8",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift18_9",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Colourshift18_10",
+      "folder": 11,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Pink chase",
+      "folder": 12,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Pink chase_1",
+      "folder": 12,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Pink chase_2",
+      "folder": 12,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Alles",
+      "a": {},
+      "b": {}
     }
   ],
   "gui": {
@@ -6742,12 +14396,12 @@
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
-        "active": true,
+        "active": false,
         "solo": false,
         "mode": "primary",
         "fade-in": 7,
         "fade-out": 7,
-        "width": 640,
+        "width": 666,
         "height": 300,
         "faders": [
           {
