@@ -1054,6 +1054,22 @@
         "PAR3 C",
         "PAR3 D"
       ]
+    },
+    {
+      "name": "Raamlampen",
+      "parent": 0,
+      "fixtures": [
+        "TL-3 A",
+        "LP5IP A",
+        "TL-3 B",
+        "TL-3 C",
+        "TL-3 D",
+        "TL-3 E",
+        "LP5IP B",
+        "TL-3 F",
+        "LP5IP C",
+        "TL-3 G"
+      ]
     }
   ],
   "controls": [
@@ -3995,47 +4011,178 @@
       }
     },
     {
-      "type": "time-sequence",
-      "name": "Hoofdsequence",
-      "parent": 1,
-      "sustain": false,
-      "repeat-count": 0,
-      "sequence": {
-        "inputs": [
-          {
-            "folder": 3,
-            "name": "Groen-rood"
-          },
-          {
-            "folder": 5,
-            "name": "Kleurverloop"
-          }
-        ]
-      },
-      "steps": [
+      "type": "preset-collection",
+      "name": "Regenboog",
+      "parent": 3,
+      "values": [
         {
-          "trigger": {
-            "type": "delay",
-            "delay-in-ms": 10000,
-            "delay-in-beats": 1,
-            "delay-in-syncs": 1
-          },
-          "transition": {
-            "length-in-ms": 5000,
-            "type": "fade"
-          }
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
         },
         {
-          "trigger": {
-            "type": "delay",
-            "delay-in-ms": 60000,
-            "delay-in-beats": 1,
-            "delay-in-syncs": 1
-          },
-          "transition": {
-            "length-in-ms": 5000,
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 5460819
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 10855845
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 8421504
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 9737364
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 12895428
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 4605510
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 9145227
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 1,
+          "value": 8388607
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 11744050
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 5033164
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 2,
+          "value": 8388607
+        }
+      ]
+    },
+    {
+      "type": "effect",
+      "name": "Hoofdsequence",
+      "parent": 1,
+      "effect_type": "Random select",
+      "properties": [
+        {
+          "name": "delay",
+          "value": 60000
+        },
+        {
+          "name": "transition",
+          "value": {
+            "length-in-ms": 7500,
             "type": "fade"
           }
+        }
+      ],
+      "connections": [
+        {
+          "folder": 3,
+          "name": "Groen-rood"
+        },
+        {
+          "folder": 5,
+          "name": "Kleurverloop"
+        },
+        {
+          "folder": 3,
+          "name": "Regenboog"
         }
       ]
     },
@@ -4761,7 +4908,10 @@
     {
       "controllable-ref": "Programma",
       "folder": 1,
-      "a": {},
+      "a": {
+        "value": 16777215,
+        "target-value": 16777215
+      },
       "b": {}
     },
     {
@@ -4827,12 +4977,6 @@
     {
       "controllable-ref": "Paars mild_10",
       "folder": 4,
-      "a": {},
-      "b": {}
-    },
-    {
-      "controllable-ref": "Hoofdsequence",
-      "folder": 1,
       "a": {},
       "b": {}
     },
@@ -5031,6 +5175,18 @@
       "folder": 5,
       "a": {},
       "b": {}
+    },
+    {
+      "controllable-ref": "Regenboog",
+      "folder": 3,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Hoofdsequence",
+      "folder": 1,
+      "a": {},
+      "b": {}
     }
   ],
   "gui": {
@@ -5040,12 +5196,12 @@
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
-        "active": true,
+        "active": false,
         "solo": false,
         "mode": "primary",
         "fade-in": 7,
         "fade-out": 7,
-        "width": 100,
+        "width": 639,
         "height": 300,
         "faders": [
           {
@@ -5185,7 +5341,12 @@
             "display-flash-button": true,
             "display-check-button": true,
             "overlay-fade-buttons": true,
-            "source-values": []
+            "source-values": [
+              {
+                "folder": 3,
+                "name": "Regenboog"
+              }
+            ]
           }
         ]
       }
