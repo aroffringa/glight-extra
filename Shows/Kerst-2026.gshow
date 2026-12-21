@@ -28,6 +28,16 @@
       "id": 5,
       "name": "Kleurverloop",
       "parent": 3
+    },
+    {
+      "id": 6,
+      "name": "Chases",
+      "parent": 0
+    },
+    {
+      "id": 7,
+      "name": "1-2 colors",
+      "parent": 6
     }
   ],
   "theatre": {
@@ -4154,6 +4164,503 @@
       ]
     },
     {
+      "type": "preset-collection",
+      "name": "Red-Black",
+      "parent": 7,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Black-LBlue",
+      "parent": 7,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Orange-Black",
+      "parent": 7,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 1,
+          "value": 8421504
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 8421504
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 8421504
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 1,
+          "value": 8421504
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 8421504
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 1,
+          "value": 8422161
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 1,
+          "value": 8422161
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 1,
+          "value": 8422161
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 1,
+          "value": 8422161
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 1,
+          "value": 8422161
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Black-Green",
+      "parent": 7,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Purple-Black",
+      "parent": 7,
+      "values": [
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 12632256
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 12632256
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 12632256
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 12632256
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 12632256
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 12632256
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 12632256
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 12633242
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 12633242
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 12633242
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Black-Yellow",
+      "parent": 7,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "1-2 colors",
+      "parent": 7,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 0,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 7500,
+        "type": "constant_acceleration"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "folder": 7,
+            "name": "Red-Black"
+          },
+          {
+            "folder": 7,
+            "name": "Black-LBlue"
+          },
+          {
+            "folder": 7,
+            "name": "Orange-Black"
+          },
+          {
+            "folder": 7,
+            "name": "Black-Green"
+          },
+          {
+            "folder": 7,
+            "name": "Purple-Black"
+          },
+          {
+            "folder": 7,
+            "name": "Black-Yellow"
+          }
+        ]
+      }
+    },
+    {
       "type": "effect",
       "name": "Hoofdsequence",
       "parent": 1,
@@ -4183,6 +4690,10 @@
         {
           "folder": 3,
           "name": "Regenboog"
+        },
+        {
+          "folder": 7,
+          "name": "1-2 colors"
         }
       ]
     },
@@ -4908,10 +5419,7 @@
     {
       "controllable-ref": "Programma",
       "folder": 1,
-      "a": {
-        "value": 16777215,
-        "target-value": 16777215
-      },
+      "a": {},
       "b": {}
     },
     {
@@ -5187,6 +5695,50 @@
       "folder": 1,
       "a": {},
       "b": {}
+    },
+    {
+      "controllable-ref": "Orange-Black",
+      "folder": 7,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Black-LBlue",
+      "folder": 7,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Red-Black",
+      "folder": 7,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Black-Green",
+      "folder": 7,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Purple-Black",
+      "folder": 7,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Black-Yellow",
+      "folder": 7,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "1-2 colors",
+      "folder": 7,
+      "a": {
+        "fade-speed": 0.33
+      },
+      "b": {}
     }
   ],
   "gui": {
@@ -5196,12 +5748,12 @@
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
-        "active": false,
+        "active": true,
         "solo": false,
         "mode": "primary",
         "fade-in": 7,
         "fade-out": 7,
-        "width": 639,
+        "width": 907,
         "height": 300,
         "faders": [
           {
@@ -5345,6 +5897,66 @@
               {
                 "folder": 3,
                 "name": "Regenboog"
+              }
+            ]
+          },
+          {
+            "fader-type": "fader",
+            "display-flash-button": true,
+            "display-check-button": true,
+            "overlay-fade-buttons": true,
+            "source-values": [
+              {
+                "folder": 7,
+                "name": "1-2 colors"
+              }
+            ]
+          },
+          {
+            "fader-type": "fader",
+            "display-flash-button": true,
+            "display-check-button": true,
+            "overlay-fade-buttons": true,
+            "source-values": [
+              {
+                "folder": 7,
+                "name": "Black-LBlue"
+              }
+            ]
+          },
+          {
+            "fader-type": "fader",
+            "display-flash-button": true,
+            "display-check-button": true,
+            "overlay-fade-buttons": true,
+            "source-values": [
+              {
+                "folder": 7,
+                "name": "Red-Black"
+              }
+            ]
+          },
+          {
+            "fader-type": "fader",
+            "display-flash-button": true,
+            "display-check-button": true,
+            "overlay-fade-buttons": true,
+            "source-values": [
+              {
+                "folder": 7,
+                "name": "Black-Green"
+              }
+            ]
+          },
+          {
+            "fader-type": "fader",
+            "display-flash-button": true,
+            "display-check-button": true,
+            "overlay-fade-buttons": true,
+            "source-values": [
+              {
+                "folder": 7,
+                "name": "Purple-Black"
               }
             ]
           }

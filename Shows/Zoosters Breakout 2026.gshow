@@ -10803,16 +10803,6 @@
           "controllable-ref": "Ree Gr",
           "folder": 2,
           "value": 16777215
-        },
-        {
-          "controllable-ref": "Heg",
-          "folder": 2,
-          "value": 16777215
-        },
-        {
-          "controllable-ref": "Poort Gr",
-          "folder": 2,
-          "value": 16777215
         }
       ]
     },
@@ -16741,7 +16731,7 @@
   ],
   "gui": {
     "window-width": 1920,
-    "window-height": 1200,
+    "window-height": 1139,
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
