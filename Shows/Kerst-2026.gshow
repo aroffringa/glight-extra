@@ -4762,7 +4762,7 @@
         },
         {
           "name": "end_pattern",
-          "value": "XXXX-XX-XX 11:00:00"
+          "value": "XXXX-XX-XX 09:45:00"
         },
         {
           "name": "transition_in",
@@ -4788,6 +4788,65 @@
     },
     {
       "type": "preset-collection",
+      "name": "Heg",
+      "parent": 2,
+      "values": [
+        {
+          "controllable-ref": "Light F",
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "effect",
+      "name": "Overdag",
+      "parent": 1,
+      "effect_type": "Timer",
+      "properties": [
+        {
+          "name": "start_pattern",
+          "value": "XXXX-XX-XX 09:15:00"
+        },
+        {
+          "name": "end_pattern",
+          "value": "XXXX-XX-XX 15:00:00"
+        },
+        {
+          "name": "transition_in",
+          "value": {
+            "length-in-ms": 10000,
+            "type": "fade"
+          }
+        },
+        {
+          "name": "transition_out",
+          "value": {
+            "length-in-ms": 10000,
+            "type": "fade"
+          }
+        }
+      ],
+      "connections": [
+        {
+          "folder": 2,
+          "name": "Ree Kl"
+        },
+        {
+          "folder": 2,
+          "name": "Ree Gr"
+        },
+        {
+          "folder": 2,
+          "name": "Spar"
+        },
+        {
+          "folder": 2,
+          "name": "Heg"
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
       "name": "Timers",
       "parent": 1,
       "values": [
@@ -4800,6 +4859,11 @@
           "controllable-ref": "Ochtendtimer",
           "folder": 1,
           "value": 16777215
+        },
+        {
+          "controllable-ref": "Overdag",
+          "folder": 1,
+          "value": 16777215
         }
       ]
     },
@@ -4808,17 +4872,6 @@
       "name": "Light E",
       "parent": 0,
       "fixture-ref": "Light E"
-    },
-    {
-      "type": "preset-collection",
-      "name": "Heg",
-      "parent": 2,
-      "values": [
-        {
-          "controllable-ref": "Light F",
-          "value": 16777215
-        }
-      ]
     },
     {
       "type": "preset-collection",
@@ -5735,9 +5788,13 @@
     {
       "controllable-ref": "1-2 colors",
       "folder": 7,
-      "a": {
-        "fade-speed": 0.33
-      },
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Overdag",
+      "folder": 1,
+      "a": {},
       "b": {}
     }
   ],
@@ -5748,7 +5805,7 @@
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
-        "active": true,
+        "active": false,
         "solo": false,
         "mode": "primary",
         "fade-in": 7,
