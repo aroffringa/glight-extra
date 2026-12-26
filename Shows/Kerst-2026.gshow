@@ -4722,7 +4722,7 @@
       "properties": [
         {
           "name": "start_pattern",
-          "value": "XXXX-XX-XX 15:00:00"
+          "value": "XXXX-XX-XX 15:30:00"
         },
         {
           "name": "end_pattern",
@@ -4762,7 +4762,7 @@
         },
         {
           "name": "end_pattern",
-          "value": "XXXX-XX-XX 09:45:00"
+          "value": "XXXX-XX-XX 09:30:00"
         },
         {
           "name": "transition_in",
@@ -4805,11 +4805,11 @@
       "properties": [
         {
           "name": "start_pattern",
-          "value": "XXXX-XX-XX 09:15:00"
+          "value": "XXXX-XX-XX 09:30:00"
         },
         {
           "name": "end_pattern",
-          "value": "XXXX-XX-XX 15:00:00"
+          "value": "XXXX-XX-XX 15:30:00"
         },
         {
           "name": "transition_in",

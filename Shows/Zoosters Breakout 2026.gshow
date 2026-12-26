@@ -5420,6 +5420,11 @@
           "controllable-ref": "LP7IP D",
           "input-index": 1,
           "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 16777215
         }
       ]
     },
@@ -5430,6 +5435,10 @@
       "values": [
         {
           "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
           "value": 16777215
         }
       ]
@@ -5445,6 +5454,15 @@
         },
         {
           "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
           "input-index": 1,
           "value": 16777215
         }
@@ -5488,6 +5506,33 @@
         },
         {
           "controllable-ref": "LP7IP D",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 12633242
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 12633242
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 12633242
+        },
+        {
+          "controllable-ref": "LP5IP C",
           "input-index": 2,
           "value": 16777215
         }
@@ -10071,6 +10116,15 @@
           "controllable-ref": "PAR3 D",
           "input-index": 2,
           "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 12582911
         }
       ]
     },
@@ -13928,15 +13982,15 @@
         },
         {
           "offset": 66775.5,
-          "duration": 1913.8,
+          "duration": 1786.86,
           "type": "control",
           "start-value": 16777216,
           "end-value": 8830113,
           "controllable-ref": "Alles"
         },
         {
-          "offset": 68689.3,
-          "duration": 1551.06,
+          "offset": 68562.4,
+          "duration": 1678.04,
           "type": "control",
           "start-value": 16777215,
           "end-value": 4194304,
@@ -13945,7 +13999,7 @@
         },
         {
           "offset": 70240.4,
-          "duration": 1596.34,
+          "duration": 1478.42,
           "type": "control",
           "start-value": 16777215,
           "end-value": 0,
@@ -13953,8 +14007,8 @@
           "folder": 3
         },
         {
-          "offset": 71836.7,
-          "duration": 1542,
+          "offset": 71718.8,
+          "duration": 1659.88,
           "type": "control",
           "start-value": 16777215,
           "end-value": 4194304,
@@ -14092,6 +14146,15 @@
           "folder": 3
         },
         {
+          "offset": 81324.3,
+          "duration": 2158.7,
+          "type": "control",
+          "start-value": 0,
+          "end-value": 16777215,
+          "controllable-ref": "Geel chase snel",
+          "folder": 10
+        },
+        {
           "offset": 83483,
           "duration": 1000,
           "type": "control",
@@ -14107,6 +14170,15 @@
           "end-value": 16777215,
           "controllable-ref": "Groen",
           "folder": 3
+        },
+        {
+          "offset": 83483,
+          "duration": 2167.8,
+          "type": "control",
+          "start-value": 0,
+          "end-value": 16777216,
+          "controllable-ref": "Snelle chase wit",
+          "folder": 14
         },
         {
           "offset": 85650.8,
@@ -14133,6 +14205,15 @@
           "end-value": 16777215,
           "controllable-ref": "LP7 regenboog",
           "folder": 3
+        },
+        {
+          "offset": 85650.8,
+          "duration": 2149.7,
+          "type": "control",
+          "start-value": 0,
+          "end-value": 16777215,
+          "controllable-ref": "Geel chase snel",
+          "folder": 10
         },
         {
           "offset": 87800.5,
@@ -14444,610 +14525,1017 @@
   "source-values": [
     {
       "controllable-ref": "Light A",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Light B",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Light C",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Light D",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Avondtimer",
       "folder": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Timers",
       "folder": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Nothing",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "A",
       "folder": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "AB",
       "folder": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "ABC",
       "folder": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "ABCD",
       "folder": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Kerst sequence",
       "folder": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Ochtendtimer",
       "folder": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Light E",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Light F",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Light G",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Ree Gr",
       "folder": 2,
       "a": {
         "value": 16777215,
-        "target-value": 16777215
+        "target-value": 16777215,
+        "fade-speed": 0.33
       },
-      "b": {}
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Ree Kl",
       "folder": 2,
       "a": {
         "value": 16777215,
-        "target-value": 16777215
+        "target-value": 16777215,
+        "fade-speed": 0.33
       },
-      "b": {}
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Poortje",
       "folder": 2,
       "a": {
         "value": 16777215,
-        "target-value": 16777215
+        "target-value": 16777215,
+        "fade-speed": 0.33
       },
-      "b": {}
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Spar",
       "folder": 2,
       "a": {
         "value": 16777215,
-        "target-value": 16777215
+        "target-value": 16777215,
+        "fade-speed": 0.33
       },
-      "b": {}
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Heg",
       "folder": 2,
       "a": {
         "value": 16777215,
-        "target-value": 16777215
+        "target-value": 16777215,
+        "fade-speed": 0.33
       },
-      "b": {}
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "ABCDE",
       "folder": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "ABCDEF",
       "folder": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP5IP A",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP5IP A",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP5IP A",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP5IP B",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP5IP B",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP5IP B",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP5IP C",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP5IP C",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP5IP C",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 A",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 A",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 A",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 B",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 B",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 B",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 C",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 C",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 C",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 D",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 D",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 D",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 E",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 E",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 E",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 F",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 F",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 F",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 G",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 G",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "TL-3 G",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Rood",
       "folder": 3,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Blauw",
       "folder": 3,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Groen-rood",
       "folder": 3,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Programma",
       "folder": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Paars mild",
       "folder": 4,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Paars mild_1",
       "folder": 4,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Paars mild_2",
       "folder": 4,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Paars mild_3",
       "folder": 4,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Paars mild_4",
       "folder": 4,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Paars mild_5",
       "folder": 4,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Paars mild_6",
       "folder": 4,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Paars mild_7",
       "folder": 4,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Paars mild_8",
       "folder": 4,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Paars mild_9",
       "folder": 4,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Paars mild_10",
       "folder": 4,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Hoofdsequence",
       "folder": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP7IP A",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP7IP A",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP7IP A",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP7IP B",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP7IP B",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP7IP B",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP7IP C",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP7IP C",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP7IP C",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP7IP D",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP7IP D",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP7IP D",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "PAR3 A",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "PAR3 A",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "PAR3 A",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "PAR3 B",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "PAR3 B",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "PAR3 B",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "PAR3 C",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "PAR3 C",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "PAR3 C",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "PAR3 D",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "PAR3 D",
       "input-index": 1,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "PAR3 D",
       "input-index": 2,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Groen",
       "folder": 3,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Kleurverloop",
       "folder": 5,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Kleurverloop_1",
       "folder": 5,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Kleurverloop_2",
       "folder": 5,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Kleurverloop_3",
       "folder": 5,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Kleurverloop_4",
       "folder": 5,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Kleurverloop_5",
       "folder": 5,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Kleurverloop_6",
       "folder": 5,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Kleurverloop_7",
       "folder": 5,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Kleurverloop_8",
       "folder": 5,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Zoosters Breakout",
@@ -15059,1674 +15547,2789 @@
       "folder": 2,
       "a": {
         "value": 16777215,
-        "target-value": 16777215
+        "target-value": 16777215,
+        "fade-speed": 0.33
       },
-      "b": {}
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Gradient geel-groen-paars",
       "folder": 6,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase_1",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase_2",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase_3",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase_4",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase_5",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase_6",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase_7",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase_8",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase_9",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase_10",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase_11",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase_12",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase_13",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Random wit chase_14",
       "folder": 7,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "A-Groen",
       "folder": 8,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "B-Rood",
       "folder": 8,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "C-Geel",
       "folder": 8,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Muur paars",
       "folder": 8,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "R1-rood",
       "folder": 6,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "R2-Lblauw",
       "folder": 6,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "R3-geel",
       "folder": 6,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "R2-rood",
       "folder": 6,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "R1-groen",
       "folder": 6,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Regenboog",
       "folder": 6,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_1",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_2",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_3",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_4",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_5",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_6",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_7",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_8",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_9",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_10",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_11",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_12",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_13",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_14",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_15",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_16",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_17",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Geel chase snel_18",
       "folder": 10,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Ro-gr-ge-bl",
       "folder": 8,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Fire",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift1_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift1_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift1_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift1_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift1_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift1_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift1_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift1_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift1_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift1_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift2_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift2_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift2_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift2_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift2_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift2_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift2_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift2_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift2_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift2_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift3_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift3_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift3_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift3_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift3_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift3_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift3_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift3_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift3_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift3_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift4_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift4_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift4_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift4_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift4_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift4_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift4_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift4_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift4_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift4_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift5_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift5_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift5_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift5_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift5_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift5_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift5_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift5_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift5_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift5_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift6_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift6_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift6_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift6_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift6_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift6_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift6_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift6_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift6_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift6_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift7_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift7_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift7_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift7_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift7_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift7_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift7_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift7_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift7_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift7_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift8_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift8_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift8_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift8_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift8_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift8_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift8_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift8_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift8_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift8_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift9_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift9_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift9_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift9_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift9_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift9_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift9_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift9_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift9_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift9_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift10_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift10_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift10_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift10_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift10_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift10_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift10_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift10_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift10_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift10_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift11",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift11_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift11_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift11_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift11_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift11_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift11_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift11_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift11_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift11_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift11_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift12",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift12_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift12_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift12_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift12_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift12_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift12_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift12_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift12_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift12_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift12_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift13",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift13_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift13_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift13_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift13_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift13_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift13_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift13_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift13_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift13_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift13_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift14",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift14_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift14_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift14_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift14_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift14_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift14_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift14_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift14_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift14_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift14_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift15",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift15_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift15_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift15_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift15_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift15_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift15_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift15_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift15_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift15_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift15_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift16",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift16_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift16_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift16_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift16_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift16_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift16_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift16_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift16_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift16_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift16_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift17",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift17_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift17_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift17_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift17_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift17_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift17_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift17_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift17_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift17_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift17_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift18",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift18_1",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift18_2",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift18_3",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift18_4",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift18_5",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift18_6",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift18_7",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift18_8",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift18_9",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Colourshift18_10",
       "folder": 11,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Pink chase",
       "folder": 12,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Pink chase_1",
       "folder": 12,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Pink chase_2",
       "folder": 12,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Alles",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Rechts rood-geel gradient",
       "folder": 3,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Links groen-cyan gradient",
       "folder": 3,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Rechts rose-wit gradient",
       "folder": 3,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Links ww-rose gradient",
       "folder": 3,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Par3 ww",
       "folder": 3,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Alles wat snel kan",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Strobe",
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_1",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_2",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_3",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_4",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_5",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_6",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_7",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_8",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_9",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_10",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_11",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_12",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_13",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_14",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_15",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_16",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_17",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Snelle chase wit_18",
       "folder": 14,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "LP7 regenboog",
       "folder": 3,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Paars-geel",
       "folder": 3,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     },
     {
       "controllable-ref": "Oranje-blauw",
       "folder": 3,
-      "a": {},
-      "b": {}
+      "a": {
+        "fade-speed": 1
+      },
+      "b": {
+        "fade-speed": 1
+      }
     }
   ],
   "gui": {
@@ -16735,12 +18338,12 @@
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
-        "active": true,
+        "active": false,
         "solo": false,
         "mode": "primary",
         "fade-in": 7,
         "fade-out": 7,
-        "width": 666,
+        "width": 864,
         "height": 300,
         "faders": [
           {
@@ -16882,8 +18485,8 @@
             "overlay-fade-buttons": true,
             "source-values": [
               {
-                "folder": 5,
-                "name": "Kleurverloop"
+                "folder": 6,
+                "name": "Regenboog"
               }
             ]
           },
