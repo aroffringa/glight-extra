@@ -7157,17 +7157,17 @@
     },
     {
       "type": "effect",
-      "name": "Nieuwjaar timer",
+      "name": "Nieuwjaar timer chase",
       "parent": 1,
       "effect_type": "Timer",
       "properties": [
         {
           "name": "start_pattern",
-          "value": "XXXX-XX-XX 00:00:00"
+          "value": "XXXX-XX-XX 00:00:30"
         },
         {
           "name": "end_pattern",
-          "value": "XXXX-XX-XX 00:05:00"
+          "value": "XXXX-XX-XX 00:30:00"
         },
         {
           "name": "transition_in",
@@ -7232,12 +7232,47 @@
       ]
     },
     {
+      "type": "effect",
+      "name": "Nieuwjaar timer strobe",
+      "parent": 1,
+      "effect_type": "Timer",
+      "properties": [
+        {
+          "name": "start_pattern",
+          "value": "XXXX-XX-XX 00:00:00"
+        },
+        {
+          "name": "end_pattern",
+          "value": "XXXX-XX-XX 00:00:30"
+        },
+        {
+          "name": "transition_in",
+          "value": {
+            "length-in-ms": 0,
+            "type": "fade"
+          }
+        },
+        {
+          "name": "transition_out",
+          "value": {
+            "length-in-ms": 0,
+            "type": "fade"
+          }
+        }
+      ],
+      "connections": [
+        {
+          "name": "Strobe"
+        }
+      ]
+    },
+    {
       "type": "preset-collection",
       "name": "Nieuwjaarstimers",
       "parent": 1,
       "values": [
         {
-          "controllable-ref": "Nieuwjaar timer",
+          "controllable-ref": "Nieuwjaar timer chase",
           "folder": 1,
           "value": 16777215
         },
@@ -7248,6 +7283,11 @@
         },
         {
           "controllable-ref": "Pre-countdown timer",
+          "folder": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Nieuwjaar timer strobe",
           "folder": 1,
           "value": 16777215
         }
@@ -7284,10 +7324,7 @@
     {
       "controllable-ref": "Timers",
       "folder": 1,
-      "a": {
-        "value": 16777215,
-        "target-value": 16777215
-      },
+      "a": {},
       "b": {}
     },
     {
@@ -8099,7 +8136,7 @@
       "b": {}
     },
     {
-      "controllable-ref": "Nieuwjaar timer",
+      "controllable-ref": "Nieuwjaar timer chase",
       "folder": 1,
       "a": {},
       "b": {}
@@ -8107,7 +8144,10 @@
     {
       "controllable-ref": "Nieuwjaarstimers",
       "folder": 1,
-      "a": {},
+      "a": {
+        "value": 16777215,
+        "target-value": 16777215
+      },
       "b": {}
     },
     {
@@ -8115,12 +8155,18 @@
       "folder": 1,
       "a": {},
       "b": {}
+    },
+    {
+      "controllable-ref": "Nieuwjaar timer strobe",
+      "folder": 1,
+      "a": {},
+      "b": {}
     }
   ],
   "gui": {
     "show-projections": false,
-    "window-width": 1014,
-    "window-height": 488,
+    "window-width": 1920,
+    "window-height": 1139,
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
