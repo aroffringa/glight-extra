@@ -6735,6 +6735,523 @@
           }
         ]
       }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Alles snel aan",
+      "parent": 0,
+      "values": [
+        {
+          "controllable-ref": "LP5IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP5IP C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 D",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 E",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 F",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "TL-3 G",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "LP7IP D",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 A",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 B",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 C",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "PAR3 D",
+          "input-index": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Ree Kl",
+          "folder": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Ree Gr",
+          "folder": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Strobe",
+      "parent": 0,
+      "trigger": {
+        "type": "sync",
+        "delay-in-ms": 500,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 2
+      },
+      "transition": {
+        "length-in-ms": 250,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "name": "Alles snel aan"
+          },
+          {
+            "name": "Nothing"
+          }
+        ]
+      }
+    },
+    {
+      "type": "preset-collection",
+      "name": "Alles",
+      "parent": 0,
+      "values": [
+        {
+          "controllable-ref": "Alles snel aan",
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Poortje",
+          "folder": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Spar",
+          "folder": 2,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Heg",
+          "folder": 2,
+          "value": 16777215
+        }
+      ]
+    },
+    {
+      "type": "chase",
+      "name": "Countdown",
+      "parent": 0,
+      "trigger": {
+        "type": "delay",
+        "delay-in-ms": 500,
+        "delay-in-beats": 1,
+        "delay-in-syncs": 1
+      },
+      "transition": {
+        "length-in-ms": 0,
+        "type": "fade"
+      },
+      "sequence": {
+        "inputs": [
+          {
+            "name": "Alles"
+          },
+          {
+            "name": "Nothing"
+          }
+        ]
+      }
+    },
+    {
+      "type": "effect",
+      "name": "Nieuwjaar",
+      "parent": 1,
+      "effect_type": "Random select",
+      "properties": [
+        {
+          "name": "delay",
+          "value": 2000
+        },
+        {
+          "name": "transition",
+          "value": {
+            "length-in-ms": 0,
+            "type": "fade"
+          }
+        }
+      ],
+      "connections": [
+        {
+          "name": "Strobe"
+        },
+        {
+          "folder": 3,
+          "name": "Regenboog"
+        },
+        {
+          "folder": 7,
+          "name": "1-2 colors"
+        },
+        {
+          "folder": 10,
+          "name": "L+R kleurchase"
+        },
+        {
+          "name": "Countdown"
+        }
+      ]
+    },
+    {
+      "type": "effect",
+      "name": "Countdown timer",
+      "parent": 1,
+      "effect_type": "Timer",
+      "properties": [
+        {
+          "name": "start_pattern",
+          "value": "XXXX-XX-XX 23:58:00"
+        },
+        {
+          "name": "end_pattern",
+          "value": "XXXX-XX-XX 00:00:00"
+        },
+        {
+          "name": "transition_in",
+          "value": {
+            "length-in-ms": 0,
+            "type": "fade"
+          }
+        },
+        {
+          "name": "transition_out",
+          "value": {
+            "length-in-ms": 0,
+            "type": "fade"
+          }
+        }
+      ],
+      "connections": [
+        {
+          "name": "Countdown"
+        }
+      ]
+    },
+    {
+      "type": "effect",
+      "name": "Nieuwjaar timer",
+      "parent": 1,
+      "effect_type": "Timer",
+      "properties": [
+        {
+          "name": "start_pattern",
+          "value": "XXXX-XX-XX 00:00:00"
+        },
+        {
+          "name": "end_pattern",
+          "value": "XXXX-XX-XX 00:05:00"
+        },
+        {
+          "name": "transition_in",
+          "value": {
+            "length-in-ms": 0,
+            "type": "fade"
+          }
+        },
+        {
+          "name": "transition_out",
+          "value": {
+            "length-in-ms": 0,
+            "type": "fade"
+          }
+        }
+      ],
+      "connections": [
+        {
+          "folder": 1,
+          "name": "Nieuwjaar"
+        }
+      ]
+    },
+    {
+      "type": "effect",
+      "name": "Pre-countdown timer",
+      "parent": 1,
+      "effect_type": "Timer",
+      "properties": [
+        {
+          "name": "start_pattern",
+          "value": "XXXX-XX-XX 15:45:00"
+        },
+        {
+          "name": "end_pattern",
+          "value": "XXXX-XX-XX 23:58:00"
+        },
+        {
+          "name": "transition_in",
+          "value": {
+            "length-in-ms": 10000,
+            "type": "fade"
+          }
+        },
+        {
+          "name": "transition_out",
+          "value": {
+            "length-in-ms": 0,
+            "type": "fade"
+          }
+        }
+      ],
+      "connections": [
+        {
+          "folder": 1,
+          "name": "Hoofdsequence"
+        },
+        {
+          "folder": 2,
+          "name": "Kerst sequence"
+        }
+      ]
+    },
+    {
+      "type": "preset-collection",
+      "name": "Nieuwjaarstimers",
+      "parent": 1,
+      "values": [
+        {
+          "controllable-ref": "Nieuwjaar timer",
+          "folder": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Countdown timer",
+          "folder": 1,
+          "value": 16777215
+        },
+        {
+          "controllable-ref": "Pre-countdown timer",
+          "folder": 1,
+          "value": 16777215
+        }
+      ]
     }
   ],
   "source-values": [
@@ -7548,12 +8065,62 @@
       "folder": 10,
       "a": {},
       "b": {}
+    },
+    {
+      "controllable-ref": "Alles snel aan",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Strobe",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Alles",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Countdown",
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Nieuwjaar",
+      "folder": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Countdown timer",
+      "folder": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Nieuwjaar timer",
+      "folder": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Nieuwjaarstimers",
+      "folder": 1,
+      "a": {},
+      "b": {}
+    },
+    {
+      "controllable-ref": "Pre-countdown timer",
+      "folder": 1,
+      "a": {},
+      "b": {}
     }
   ],
   "gui": {
     "show-projections": false,
-    "window-width": 1920,
-    "window-height": 1139,
+    "window-width": 1014,
+    "window-height": 488,
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
@@ -7740,8 +8307,7 @@
             "overlay-fade-buttons": true,
             "source-values": [
               {
-                "folder": 7,
-                "name": "Red-Black"
+                "name": "Strobe"
               }
             ]
           },
@@ -7752,8 +8318,7 @@
             "overlay-fade-buttons": true,
             "source-values": [
               {
-                "folder": 7,
-                "name": "Black-Green"
+                "name": "Countdown"
               }
             ]
           },
@@ -7764,8 +8329,20 @@
             "overlay-fade-buttons": true,
             "source-values": [
               {
-                "folder": 7,
-                "name": "Purple-Black"
+                "folder": 1,
+                "name": "Nieuwjaar"
+              }
+            ]
+          },
+          {
+            "fader-type": "fader",
+            "display-flash-button": true,
+            "display-check-button": true,
+            "overlay-fade-buttons": true,
+            "source-values": [
+              {
+                "folder": 1,
+                "name": "Nieuwjaarstimers"
               }
             ]
           }
