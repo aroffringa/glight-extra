@@ -6347,11 +6347,6 @@
           "controllable-ref": "Ochtendtimer",
           "folder": 1,
           "value": 16777215
-        },
-        {
-          "controllable-ref": "Overdag",
-          "folder": 1,
-          "value": 16777215
         }
       ]
     },
@@ -7324,7 +7319,10 @@
     {
       "controllable-ref": "Timers",
       "folder": 1,
-      "a": {},
+      "a": {
+        "value": 16777215,
+        "target-value": 16777215
+      },
       "b": {}
     },
     {
@@ -8144,10 +8142,7 @@
     {
       "controllable-ref": "Nieuwjaarstimers",
       "folder": 1,
-      "a": {
-        "value": 16777215,
-        "target-value": 16777215
-      },
+      "a": {},
       "b": {}
     },
     {
@@ -8165,8 +8160,8 @@
   ],
   "gui": {
     "show-projections": false,
-    "window-width": 1920,
-    "window-height": 1139,
+    "window-width": 599,
+    "window-height": 343,
     "states": [
       {
         "name": "Hoofdbesturing kerst 2026",
@@ -8353,7 +8348,8 @@
             "overlay-fade-buttons": true,
             "source-values": [
               {
-                "name": "Strobe"
+                "folder": 1,
+                "name": "Overdag"
               }
             ]
           },
